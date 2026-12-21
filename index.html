@@ -6,6 +6,10 @@
   <title>Hotel Ajanta - Gulalwadi Circle, Mumbai | Comfortable &amp; Central Stays</title>
   <meta name="description" content="Welcome to Hotel Ajanta at 542, Gulalwadi Circle, Mumbai 400004. Air-conditioned Deluxe, Triple & Quadruple family rooms, 24-hour front desk, free Wi-Fi, room service, and nearby private parking.">
 
+  <!-- Custom Hotel Ajanta Favicon (Browser Tab Logo) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230D2B24'/%3E%3Crect x='4' y='4' width='56' height='56' rx='11' fill='none' stroke='%23D8C39E' stroke-width='3'/%3E%3Cpath d='M16 25L32 13L48 25' fill='none' stroke='%23D8C39E' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ctext x='32' y='49' text-anchor='middle' font-family='Arial, sans-serif' font-weight='800' font-size='25' fill='%23D8C39E' letter-spacing='1'%3EHA%3C/text%3E%3C/svg%3E">
+  <link rel="apple-touch-icon" href="assets/images/favicon.svg">
+
   <!-- Google Fonts: Plus Jakarta Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -528,18 +532,108 @@ footer > .container {
   font-weight: 600;
 }
 
-/* Hero Section with Direct Clear Landscape Room Photo (Zero Colour Tint Overlay) */
+/* Hero Section: Deep Royal Emerald Backdrop + Framed Portrait Exterior Showcase (Zero Gradients) */
 .hero-banner {
   position: relative;
-  background: var(--emerald-primary) url('assets/images/room-compact.jpg') center 60%/cover no-repeat;
-  padding: 6.5rem 0 5.5rem;
+  overflow: hidden;
+  background-color: #0D2B24;
+  padding: 4.5rem 0 5.5rem;
   color: #ffffff;
+  box-shadow: inset 0 -2px 0 rgba(216, 195, 158, 0.22);
+}
+
+.hero-banner::before {
+  content: "";
+  position: absolute;
+  top: -90px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 72%;
+  height: 210px;
+  background-color: rgba(255, 255, 255, 0.11);
+  filter: blur(85px);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.hero-banner::after {
+  content: "";
+  position: absolute;
+  top: -25%;
+  left: -55%;
+  width: 24%;
+  height: 150%;
+  background-color: rgba(255, 255, 255, 0.055);
+  filter: blur(22px);
+  transform: skewX(-22deg);
+  pointer-events: none;
+  z-index: 0;
+  animation: bgShineDrift 11s cubic-bezier(0.4, 0, 0.2, 1) infinite;
 }
 
 .hero-banner h1,
 .hero-banner p.lead {
   color: #ffffff !important;
-  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.9), 0 1px 4px rgba(0, 0, 0, 0.96);
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.45);
+}
+
+.hero-banner p.lead {
+  color: #EAE6DC !important;
+}
+
+.hero-exterior-card {
+  position: relative;
+  display: inline-block;
+  width: 100%;
+  max-width: 340px;
+  border-radius: 1rem;
+  border: 3px solid #D8C39E;
+  background-color: #0D2B24;
+  overflow: hidden;
+  cursor: pointer;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.42), 0 0 0 1px rgba(255, 255, 255, 0.18);
+  transition: transform 0.35s cubic-bezier(0.16, 1, 0.36, 1), box-shadow 0.35s ease;
+  animation: heroRiseUp 0.7s cubic-bezier(0.16, 1, 0.36, 1) 0.28s both;
+}
+
+.hero-exterior-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 24px 48px rgba(0, 0, 0, 0.5), 0 0 0 2px #D8C39E;
+}
+
+.hero-exterior-img {
+  width: 100%;
+  height: 440px;
+  object-fit: cover;
+  object-position: center 22%;
+  display: block;
+  transition: transform 0.5s cubic-bezier(0.16, 1, 0.36, 1);
+}
+
+.hero-exterior-card:hover .hero-exterior-img {
+  transform: scale(1.04);
+}
+
+.hero-exterior-caption {
+  position: absolute;
+  bottom: 0.75rem;
+  left: 0.75rem;
+  right: 0.75rem;
+  background-color: #0D2B24;
+  color: #D8C39E;
+  border: 1px solid #D8C39E;
+  border-radius: 0.5rem;
+  padding: 0.4rem 0.75rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.gallery-img-exterior {
+  object-position: center 20%;
 }
 
 /* Hero Section Entrance Choreography */
@@ -969,7 +1063,15 @@ footer button.text-secondary:hover {
 
   /* Hero Section Mobile */
   .hero-banner {
-    padding: 4.25rem 1rem 3.25rem;
+    padding: 3rem 0.75rem 3rem;
+  }
+
+  .hero-exterior-card {
+    max-width: 280px;
+  }
+
+  .hero-exterior-img {
+    height: 360px;
   }
 
   .hero-banner h1 {
@@ -1162,25 +1264,39 @@ footer button.text-secondary:hover {
   </nav>
 
   <!-- ==========================================================================
-       Hero Section (Direct Clear Room Photo, Zero Colour Overlay)
+       Hero Section (Deep Royal Emerald + Framed Hotel Ajanta Exterior Photo)
        ========================================================================== -->
   <section id="home" class="hero-banner">
-    <div class="container position-relative text-center" style="z-index: 2; max-width: 820px;">
-      <span class="badge bg-primary text-uppercase px-3 py-2 mb-3 fw-bold"><i class="fa-solid fa-location-dot me-1"></i> Gulalwadi Circle, Mumbai • Maharashtra</span>
-      <h1 class="display-4 fw-bold text-white mb-3">A Comfortable &amp; Central Stay at Hotel Ajanta</h1>
-      <p class="lead text-light mb-4">
-        Located at 542, Gulalwadi Circle in Mumbai. Air-conditioned family rooms, 24-hour front desk, free Wi-Fi, room service, and nearby private parking at honest rates.
-      </p>
-      <div class="d-flex justify-content-center gap-3 flex-wrap">
-        <button type="button" class="btn btn-primary btn-lg" data-bs-toggle="modal" data-bs-target="#bookingModal" onclick="calculateBookingPrice()">
-          <i class="fa-brands fa-whatsapp me-1"></i> Book via WhatsApp
-        </button>
-        <a href="#rooms" class="btn btn-secondary btn-lg">
-          <i class="fa-solid fa-bed me-1"></i> View Rooms
-        </a>
-        <a href="tel:+919136121289" class="btn btn-secondary btn-lg">
-          <i class="fa-solid fa-phone me-1 text-primary"></i> Call Reception
-        </a>
+    <div class="container position-relative" style="z-index: 2;">
+      <div class="row align-items-center g-4 g-lg-5">
+        <div class="col-lg-7 text-center text-lg-start">
+          <span class="badge bg-primary text-uppercase px-3 py-2 mb-3 fw-bold"><i class="fa-solid fa-location-dot me-1"></i> Gulalwadi Circle, Mumbai • Maharashtra</span>
+          <h1 class="display-4 fw-bold text-white mb-3">A Comfortable &amp; Central Stay at Hotel Ajanta</h1>
+          <p class="lead text-light mb-4">
+            Located at 542, Gulalwadi Circle in Mumbai. Air-conditioned family rooms, 24-hour front desk, free Wi-Fi, room service, and nearby private parking at honest rates.
+          </p>
+          <div class="d-flex justify-content-center justify-content-lg-start gap-3 flex-wrap">
+            <button type="button" class="btn btn-primary btn-lg" data-bs-toggle="modal" data-bs-target="#bookingModal" onclick="calculateBookingPrice()">
+              <i class="fa-brands fa-whatsapp me-1"></i> Book via WhatsApp
+            </button>
+            <a href="#rooms" class="btn btn-secondary btn-lg">
+              <i class="fa-solid fa-bed me-1"></i> View Rooms
+            </a>
+            <a href="tel:+919136121289" class="btn btn-secondary btn-lg">
+              <i class="fa-solid fa-phone me-1 text-primary"></i> Call Reception
+            </a>
+          </div>
+        </div>
+        <div class="col-lg-5 text-center">
+          <div class="hero-exterior-card" role="button" tabindex="0" onclick="openSingleImageLightbox('assets/images/hotel-exterior.jpg', 'Hotel Ajanta — 542, Gulalwadi Circle, Mumbai', '1900')">
+            <img src="assets/images/hotel-exterior.jpg" alt="Hotel Ajanta Building Exterior at Gulalwadi Circle, Mumbai" class="hero-exterior-img">
+            <span class="gallery-zoom-badge" title="View Full Photo"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+            <div class="hero-exterior-caption">
+              <span><i class="fa-solid fa-building me-1"></i> Hotel Ajanta Exterior</span>
+              <span>View Full</span>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -1617,13 +1733,13 @@ footer button.text-secondary:hover {
         </div>
 
         <div class="col-6 col-md-4 gallery-item" data-category="facilities">
-          <div class="gallery-card shadow-sm h-100" role="button" tabindex="0" data-src="assets/images/room-seating.jpg" data-title="Guest Room — Seating &amp; Wardrobe" data-room="1900" onclick="openGalleryLightbox(this)">
+          <div class="gallery-card shadow-sm h-100" role="button" tabindex="0" data-src="assets/images/room-seating.jpg" data-title="Guest Room — TV, Door &amp; Wardrobe" data-room="1900" onclick="openGalleryLightbox(this)">
             <div class="gallery-thumb-wrap">
-              <img src="assets/images/room-seating.jpg" alt="Guest Room Seating Chairs" class="gallery-img">
+              <img src="assets/images/room-seating.jpg" alt="Guest Room TV, Door and Wardrobe" class="gallery-img">
               <span class="gallery-zoom-badge" title="View Full Size"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
             </div>
             <div class="p-2 px-3 d-flex justify-content-between align-items-center bg-white border-top">
-              <span class="small fw-semibold text-dark text-truncate">Room Seating View</span>
+              <span class="small fw-semibold text-dark text-truncate">Room TV &amp; Wardrobe</span>
               <span class="badge bg-primary-subtle text-primary ms-1">Room</span>
             </div>
           </div>
@@ -1643,14 +1759,14 @@ footer button.text-secondary:hover {
         </div>
 
         <div class="col-6 col-md-4 gallery-item" data-category="facilities">
-          <div class="gallery-card shadow-sm h-100" role="button" tabindex="0" data-src="assets/images/room-bath.jpg" data-title="Guest Room — AC &amp; Window View" data-room="1900" onclick="openGalleryLightbox(this)">
+          <div class="gallery-card shadow-sm h-100" role="button" tabindex="0" data-src="assets/images/hotel-exterior.jpg" data-title="Hotel Ajanta — Gulalwadi Circle Exterior" data-room="1900" onclick="openGalleryLightbox(this)">
             <div class="gallery-thumb-wrap">
-              <img src="assets/images/room-bath.jpg" alt="Hotel Ajanta AC Room and Window View" class="gallery-img">
+              <img src="assets/images/hotel-exterior.jpg" alt="Hotel Ajanta Building Exterior Mumbai" class="gallery-img gallery-img-exterior">
               <span class="gallery-zoom-badge" title="View Full Size"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
             </div>
             <div class="p-2 px-3 d-flex justify-content-between align-items-center bg-white border-top">
-              <span class="small fw-semibold text-dark text-truncate">AC Room &amp; Window</span>
-              <span class="badge bg-primary-subtle text-primary ms-1">AC</span>
+              <span class="small fw-semibold text-dark text-truncate">Hotel Exterior</span>
+              <span class="badge bg-primary-subtle text-primary ms-1">Mumbai</span>
             </div>
           </div>
         </div>

@@ -507,18 +507,108 @@ footer > .container {
   font-weight: 600;
 }
 
-/* Hero Section with Direct Clear Landscape Room Photo (Zero Colour Tint Overlay) */
+/* Hero Section: Deep Royal Emerald Backdrop + Framed Portrait Exterior Showcase (Zero Gradients) */
 .hero-banner {
   position: relative;
-  background: var(--emerald-primary) url('assets/images/room-compact.jpg') center 60%/cover no-repeat;
-  padding: 6.5rem 0 5.5rem;
+  overflow: hidden;
+  background-color: #0D2B24;
+  padding: 4.5rem 0 5.5rem;
   color: #ffffff;
+  box-shadow: inset 0 -2px 0 rgba(216, 195, 158, 0.22);
+}
+
+.hero-banner::before {
+  content: "";
+  position: absolute;
+  top: -90px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 72%;
+  height: 210px;
+  background-color: rgba(255, 255, 255, 0.11);
+  filter: blur(85px);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.hero-banner::after {
+  content: "";
+  position: absolute;
+  top: -25%;
+  left: -55%;
+  width: 24%;
+  height: 150%;
+  background-color: rgba(255, 255, 255, 0.055);
+  filter: blur(22px);
+  transform: skewX(-22deg);
+  pointer-events: none;
+  z-index: 0;
+  animation: bgShineDrift 11s cubic-bezier(0.4, 0, 0.2, 1) infinite;
 }
 
 .hero-banner h1,
 .hero-banner p.lead {
   color: #ffffff !important;
-  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.9), 0 1px 4px rgba(0, 0, 0, 0.96);
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.45);
+}
+
+.hero-banner p.lead {
+  color: #EAE6DC !important;
+}
+
+.hero-exterior-card {
+  position: relative;
+  display: inline-block;
+  width: 100%;
+  max-width: 340px;
+  border-radius: 1rem;
+  border: 3px solid #D8C39E;
+  background-color: #0D2B24;
+  overflow: hidden;
+  cursor: pointer;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.42), 0 0 0 1px rgba(255, 255, 255, 0.18);
+  transition: transform 0.35s cubic-bezier(0.16, 1, 0.36, 1), box-shadow 0.35s ease;
+  animation: heroRiseUp 0.7s cubic-bezier(0.16, 1, 0.36, 1) 0.28s both;
+}
+
+.hero-exterior-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 24px 48px rgba(0, 0, 0, 0.5), 0 0 0 2px #D8C39E;
+}
+
+.hero-exterior-img {
+  width: 100%;
+  height: 440px;
+  object-fit: cover;
+  object-position: center 22%;
+  display: block;
+  transition: transform 0.5s cubic-bezier(0.16, 1, 0.36, 1);
+}
+
+.hero-exterior-card:hover .hero-exterior-img {
+  transform: scale(1.04);
+}
+
+.hero-exterior-caption {
+  position: absolute;
+  bottom: 0.75rem;
+  left: 0.75rem;
+  right: 0.75rem;
+  background-color: #0D2B24;
+  color: #D8C39E;
+  border: 1px solid #D8C39E;
+  border-radius: 0.5rem;
+  padding: 0.4rem 0.75rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.gallery-img-exterior {
+  object-position: center 20%;
 }
 
 /* Hero Section Entrance Choreography */
@@ -948,7 +1038,15 @@ footer button.text-secondary:hover {
 
   /* Hero Section Mobile */
   .hero-banner {
-    padding: 4.25rem 1rem 3.25rem;
+    padding: 3rem 0.75rem 3rem;
+  }
+
+  .hero-exterior-card {
+    max-width: 280px;
+  }
+
+  .hero-exterior-img {
+    height: 360px;
   }
 
   .hero-banner h1 {

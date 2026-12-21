@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#0D2B24"/>
+  <rect x="4" y="4" width="56" height="56" rx="11" fill="none" stroke="#D8C39E" stroke-width="3"/>
+  <path d="M16 25L32 13L48 25" fill="none" stroke="#D8C39E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="32" y="49" text-anchor="middle" font-family="Arial, sans-serif" font-weight="800" font-size="25" fill="#D8C39E" letter-spacing="1">HA</text>
+</svg>
