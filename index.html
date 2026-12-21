@@ -1,0 +1,2991 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hotel Ajanta - Gulalwadi Circle, Mumbai | Comfortable &amp; Central Stays</title>
+  <meta name="description" content="Welcome to Hotel Ajanta at 542, Gulalwadi Circle, Mumbai 400004. Air-conditioned Deluxe, Triple & Quadruple family rooms, 24-hour front desk, free Wi-Fi, room service, and nearby private parking.">
+
+  <!-- Google Fonts: Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5.3.3 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- FontAwesome 6.5.1 Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Self-Contained Custom Styles (Zero External CSS Dependencies, Strictly Zero Gradients) -->
+  <style>
+/* ==========================================================================
+   Hotel Ajanta, Mumbai - Deep Royal Emerald (#0D2B24) & Champagne Gold (#D8C39E)
+   Solid Colours Only - Strictly Zero Gradients:
+   - Deep Royal Emerald (Primary/Dark):  #0D2B24 (Hover: #143D33)
+   - Warm Champagne Gold / Sand (Accent):#D8C39E (Hover: #C7AE82)
+   - Pure White Cards, Inputs & Modals:  #FFFFFF
+   - Soft Off-White Card Inner Boxes:    #F7F5F0
+   - Clean Light Borders:                #DDD6C7
+   - Dark Text / Muted Text:             #11221D / #4B5B55
+   ========================================================================== */
+
+:root {
+  --emerald-primary: #0D2B24;
+  --emerald-hover: #143D33;
+  --champagne-accent: #D8C39E;
+  --champagne-hover: #C7AE82;
+  --pure-white: #FFFFFF;
+  --soft-off-white: #F7F5F0;
+  --light-border: #DDD6C7;
+  --text-dark: #11221D;
+  --text-muted: #4B5B55;
+  --nav-light: #EAE6DC;
+
+  /* Bootstrap 5 Overrides */
+  --bs-primary: #0D2B24;
+  --bs-primary-rgb: 13, 43, 36;
+  --bs-link-color: #0D2B24;
+  --bs-link-hover-color: #143D33;
+  --bs-border-color: #DDD6C7;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 75px;
+  overflow-x: clip;
+}
+
+body {
+  overflow-x: hidden;
+  overflow-x: clip;
+  background-color: #0D2B24 !important;
+  color: #11221D;
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  line-height: 1.6;
+}
+
+/* Headings and Typography */
+h1, h2, h3, h4, h5, h6,
+.h1, .h2, .h3, .h4, .h5, .h6 {
+  color: #11221D !important;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.text-dark {
+  color: #11221D !important;
+}
+
+.text-muted {
+  color: #4B5B55 !important;
+}
+
+.text-primary {
+  color: #0D2B24 !important;
+}
+
+.bg-light {
+  background-color: #F7F5F0 !important;
+}
+
+.bg-white {
+  background-color: #FFFFFF !important;
+}
+
+/* Synchronized Specular Shine Sweep (11s slow unison, Zero Gradients) */
+@keyframes bgShineDrift {
+  0% {
+    left: -55%;
+    opacity: 0;
+  }
+  12% {
+    opacity: 0.95;
+  }
+  65% {
+    left: 135%;
+    opacity: 0.95;
+  }
+  72%, 100% {
+    left: 135%;
+    opacity: 0;
+  }
+}
+
+/* Dark Emerald Sections (About, Facilities, Contact) */
+.section-emerald {
+  position: relative;
+  overflow: hidden;
+  background-color: #0D2B24 !important;
+  border-color: rgba(216, 195, 158, 0.24) !important;
+  box-shadow: inset 0 2px 0 rgba(255, 255, 255, 0.22), inset 0 -2px 0 rgba(255, 255, 255, 0.08);
+}
+
+/* Soft Luminous Top Glow & Skewed Diagonal Satin Shine Beam (Zero Gradients) */
+.section-emerald::before,
+footer::before {
+  content: "";
+  position: absolute;
+  top: -90px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 72%;
+  height: 210px;
+  background-color: rgba(255, 255, 255, 0.12);
+  filter: blur(85px);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.section-emerald::after,
+footer::after {
+  content: "";
+  position: absolute;
+  top: -25%;
+  left: -55%;
+  width: 24%;
+  height: 150%;
+  background-color: rgba(255, 255, 255, 0.06);
+  filter: blur(22px);
+  transform: skewX(-22deg);
+  pointer-events: none;
+  z-index: 0;
+  animation: bgShineDrift 11s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+.section-emerald > .container,
+footer > .container {
+  position: relative;
+  z-index: 2;
+}
+
+.section-emerald .card {
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.34), 0 0 0 1px rgba(216, 195, 158, 0.2) !important;
+}
+
+/* Alternating Champagne Gold Sections (Rooms, Gallery, FAQ) */
+.section-champagne {
+  position: relative;
+  background-color: #D8C39E !important;
+  border-color: rgba(13, 43, 36, 0.18) !important;
+  box-shadow: inset 0 2px 0 rgba(255, 255, 255, 0.45), inset 0 -1px 0 rgba(13, 43, 36, 0.12);
+}
+
+/* High-Contrast Typography on #0D2B24 Dark Sections */
+.section-emerald h2,
+.section-emerald > .container > .text-center h2,
+#aboutTabOverview p,
+#about .col-lg-6 > .row .fw-bold {
+  color: #FFFFFF !important;
+}
+
+.section-emerald h2 {
+  text-shadow: 0 2px 14px rgba(255, 255, 255, 0.16);
+}
+
+.section-emerald > .container > .text-center > p.text-muted,
+#aboutTabOverview p.text-muted,
+#about .col-lg-6 > .row .text-muted {
+  color: #D8C39E !important;
+}
+
+#about .col-lg-6 > .row .bg-primary-subtle {
+  background-color: #D8C39E !important;
+}
+
+#about .col-lg-6 > .row .text-primary {
+  color: #0D2B24 !important;
+}
+
+.section-emerald .badge.bg-primary-subtle {
+  background-color: #D8C39E !important;
+  color: #0D2B24 !important;
+  border: none;
+}
+
+/* High-Contrast Typography on #D8C39E Champagne Sections */
+.section-champagne h2,
+.section-champagne > .container > .text-center h2 {
+  color: #0D2B24 !important;
+}
+
+.section-champagne > .container > .text-center > p.text-muted {
+  color: #0D2B24 !important;
+  opacity: 0.88;
+}
+
+.section-champagne .badge.bg-primary {
+  background-color: #0D2B24 !important;
+  color: #FFFFFF !important;
+}
+
+.card .badge.bg-primary-subtle,
+.modal .badge.bg-primary-subtle,
+.alert .badge.bg-primary-subtle {
+  background-color: #D8C39E !important;
+  color: #0D2B24 !important;
+  border-color: #C7AE82 !important;
+}
+
+/* Light Borders across components */
+.border,
+.border-top,
+.border-bottom,
+.border-start,
+.border-end {
+  border-color: var(--light-border) !important;
+}
+
+/* Navbar: Glossy Deep Royal Emerald (#0D2B24) with Specular Sheen & Ambient Shine */
+.navbar {
+  overflow: hidden;
+  background-color: #0D2B24 !important;
+  border-bottom: 1px solid rgba(216, 195, 158, 0.28) !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.26), inset 0 -1px 0 rgba(255, 255, 255, 0.12), 0 6px 24px rgba(0, 0, 0, 0.35) !important;
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+}
+
+.navbar::before {
+  content: "";
+  position: absolute;
+  top: -55px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 65%;
+  height: 95px;
+  background-color: rgba(255, 255, 255, 0.12);
+  filter: blur(42px);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.navbar::after {
+  content: "";
+  position: absolute;
+  top: -40%;
+  left: -55%;
+  width: 18%;
+  height: 180%;
+  background-color: rgba(255, 255, 255, 0.085);
+  filter: blur(14px);
+  transform: skewX(-22deg);
+  pointer-events: none;
+  z-index: 0;
+  animation: bgShineDrift 11s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+.navbar > .container {
+  position: relative;
+  z-index: 2;
+}
+
+.navbar-brand {
+  color: #FFFFFF !important;
+  font-size: 1.25rem;
+  letter-spacing: -0.01em;
+}
+
+.navbar-brand .bg-primary {
+  background-color: #D8C39E !important;
+  color: #0D2B24 !important;
+  border: none;
+}
+
+.navbar-brand .bg-primary i {
+  color: #0D2B24 !important;
+}
+
+.navbar-brand span:first-child {
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.navbar-brand:hover span:first-child {
+  transform: scale(1.08) rotate(-3deg);
+}
+
+.navbar-toggler {
+  border-color: rgba(216, 195, 158, 0.5) !important;
+}
+
+.navbar-toggler:focus {
+  box-shadow: 0 0 0 0.2rem rgba(216, 195, 158, 0.35) !important;
+}
+
+.navbar-nav .nav-link {
+  color: #EAE6DC !important;
+  font-size: 0.92rem;
+  padding-left: 0.6rem;
+  padding-right: 0.6rem;
+  border-bottom: 2px solid transparent;
+  transition: color 0.18s ease, border-color 0.18s ease;
+}
+
+.navbar-nav .nav-link i {
+  color: #D8C39E !important;
+  transition: color 0.18s ease;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link:focus,
+.navbar-nav .nav-link.active {
+  color: #FFFFFF !important;
+  border-bottom-color: #FFFFFF;
+  text-shadow: 0 0 10px rgba(255, 255, 255, 0.35);
+}
+
+.navbar-nav .nav-link:hover i,
+.navbar-nav .nav-link:focus i,
+.navbar-nav .nav-link.active i {
+  color: #FFFFFF !important;
+}
+
+.navbar .btn-primary {
+  background-color: #FFFFFF !important;
+  border-color: #FFFFFF !important;
+  color: #0D2B24 !important;
+  box-shadow: 0 0 14px rgba(255, 255, 255, 0.28);
+}
+
+.navbar .btn-primary::after {
+  display: none !important;
+}
+
+.navbar .btn-primary:hover,
+.navbar .btn-primary:focus {
+  background-color: #F7F5F0 !important;
+  border-color: #F7F5F0 !important;
+  color: #0D2B24 !important;
+  box-shadow: 0 0 18px rgba(255, 255, 255, 0.45);
+}
+
+/* Primary Buttons: Glossy Deep Royal Emerald (#0D2B24) with Specular Shine Sweep */
+.btn-primary,
+.badge.bg-primary,
+.section-champagne .badge.bg-primary {
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-primary {
+  background-color: #0D2B24 !important;
+  border-color: rgba(255, 255, 255, 0.22) !important;
+  color: #FFFFFF !important;
+  font-weight: 600;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35), inset 0 -2px 0 rgba(0, 0, 0, 0.35), 0 4px 14px rgba(13, 43, 36, 0.32);
+  transition: background-color 0.18s ease, border-color 0.18s ease, transform 0.15s ease, box-shadow 0.2s ease;
+}
+
+.btn-primary::after,
+.badge.bg-primary::after {
+  content: "";
+  position: absolute;
+  top: -20%;
+  left: -55%;
+  width: 34%;
+  height: 140%;
+  background-color: rgba(255, 255, 255, 0.22);
+  transform: skewX(-22deg);
+  pointer-events: none;
+  transition: left 0.9s cubic-bezier(0.16, 1, 0.36, 1);
+}
+
+.btn-primary:hover::after,
+.btn-primary:focus::after {
+  left: 130%;
+}
+
+.btn-primary:hover,
+.btn-primary:focus,
+.btn-primary:active {
+  background-color: #143D33 !important;
+  border-color: rgba(255, 255, 255, 0.38) !important;
+  color: #FFFFFF !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.45), inset 0 -2px 0 rgba(0, 0, 0, 0.35), 0 8px 20px rgba(13, 43, 36, 0.42), 0 0 12px rgba(216, 195, 158, 0.28);
+}
+
+.hero-banner .btn-primary {
+  border: 2px solid #D8C39E !important;
+  animation: emeraldPulse 4.2s ease-out infinite;
+}
+
+.hero-banner .btn-primary::after,
+.hero-banner .badge.bg-primary::after,
+.section-champagne .badge.bg-primary::after {
+  animation: bgShineDrift 11s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+.btn {
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, transform 0.2s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.2s ease;
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+}
+
+.btn:active {
+  transform: scale(0.97) translateY(0);
+}
+
+/* Pulse highlight for primary Hero CTA */
+@keyframes emeraldPulse {
+  0% {
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.4), 0 0 0 0 rgba(216, 195, 158, 0.65);
+  }
+  70% {
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.4), 0 0 0 12px rgba(216, 195, 158, 0);
+  }
+  100% {
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.4), 0 0 0 0 rgba(216, 195, 158, 0);
+  }
+}
+
+/* Secondary Buttons: Warm Champagne Gold (#D8C39E) with Deep Emerald (#0D2B24) Text */
+.btn-secondary,
+.btn-soft-champagne {
+  background-color: #D8C39E !important;
+  border-color: #C7AE82 !important;
+  color: #0D2B24 !important;
+  font-weight: 600;
+  box-shadow: none;
+  transition: background-color 0.15s ease-in-out, border-color 0.15s ease-in-out;
+}
+
+.btn-secondary:hover,
+.btn-secondary:focus,
+.btn-secondary:active,
+.btn-soft-champagne:hover,
+.btn-soft-champagne:focus {
+  background-color: #C7AE82 !important;
+  border-color: #B49868 !important;
+  color: #0D2B24 !important;
+}
+
+/* Outline Buttons */
+.btn-outline-primary {
+  color: #0D2B24 !important;
+  border-color: #0D2B24 !important;
+  background-color: transparent !important;
+  font-weight: 600;
+}
+
+.btn-outline-primary:hover,
+.btn-outline-primary:focus,
+.btn-outline-primary:active {
+  background-color: #0D2B24 !important;
+  border-color: #0D2B24 !important;
+  color: #FFFFFF !important;
+}
+
+/* Cards: Pure White with Clean Borders */
+.card {
+  background-color: #FFFFFF !important;
+  border: 1px solid var(--light-border) !important;
+  border-radius: 0.5rem;
+}
+
+/* Badges */
+.badge.bg-primary {
+  background-color: #0D2B24 !important;
+  color: #FFFFFF !important;
+}
+
+.badge.bg-primary-subtle,
+.bg-primary-subtle {
+  background-color: #D8C39E !important;
+  color: #0D2B24 !important;
+}
+
+/* Price Display */
+.room-card-price {
+  color: #0D2B24 !important;
+}
+
+/* Form Fields: Pure White Background, Light Borders, Clear Focus States */
+.form-control,
+.form-select {
+  background-color: var(--pure-white) !important;
+  border: 1px solid var(--light-border) !important;
+  color: var(--text-dark) !important;
+  border-radius: 0.375rem;
+}
+
+.form-control:focus,
+.form-select:focus {
+  background-color: #FFFFFF !important;
+  border-color: #0D2B24 !important;
+  color: #11221D !important;
+  box-shadow: 0 0 0 0.2rem rgba(13, 43, 36, 0.2) !important;
+  outline: none !important;
+}
+
+.input-group-text {
+  background-color: #D8C39E !important;
+  border: 1px solid var(--light-border) !important;
+  color: #0D2B24 !important;
+  font-weight: 600;
+}
+
+/* Hero Section with Direct Clear Landscape Room Photo (Zero Colour Tint Overlay) */
+.hero-banner {
+  position: relative;
+  background: var(--emerald-primary) url('assets/images/room-compact.jpg') center 60%/cover no-repeat;
+  padding: 6.5rem 0 5.5rem;
+  color: #ffffff;
+}
+
+.hero-banner h1,
+.hero-banner p.lead {
+  color: #ffffff !important;
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.9), 0 1px 4px rgba(0, 0, 0, 0.96);
+}
+
+/* Hero Section Entrance Choreography */
+@keyframes heroRiseUp {
+  from {
+    opacity: 0;
+    transform: translateY(22px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes floatGentle {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+.hero-banner .badge {
+  animation: heroRiseUp 0.55s cubic-bezier(0.16, 1, 0.36, 1) 0.05s both, floatGentle 3.8s ease-in-out 0.8s infinite;
+}
+
+.hero-banner h1 {
+  animation: heroRiseUp 0.65s cubic-bezier(0.16, 1, 0.36, 1) 0.14s both;
+}
+
+.hero-banner p.lead {
+  animation: heroRiseUp 0.65s cubic-bezier(0.16, 1, 0.36, 1) 0.24s both;
+}
+
+.hero-banner .d-flex {
+  animation: heroRiseUp 0.65s cubic-bezier(0.16, 1, 0.36, 1) 0.34s both;
+}
+
+.booking-floating-box {
+  margin-top: -2.5rem;
+  position: relative;
+  z-index: 10;
+  animation: heroRiseUp 0.7s cubic-bezier(0.16, 1, 0.36, 1) 0.42s both;
+}
+
+/* Quick Booking Bar: Solid Warm Champagne Gold (#D8C39E) Card */
+.booking-floating-box .card {
+  background-color: #D8C39E !important;
+  border-color: #C7AE82 !important;
+}
+
+.booking-floating-box .form-label,
+.booking-floating-box .text-muted {
+  color: #11221D !important;
+}
+
+.booking-floating-box .border-top {
+  border-color: rgba(13, 43, 36, 0.2) !important;
+}
+
+/* Image Heights */
+.card-img-room {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  object-position: center;
+  border-top-left-radius: calc(0.5rem - 1px);
+  border-top-right-radius: calc(0.5rem - 1px);
+}
+
+.gallery-img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 0;
+  transition: transform 0.45s cubic-bezier(0.16, 1, 0.36, 1);
+}
+
+/* Interactive Gallery Cards */
+.gallery-card {
+  cursor: pointer;
+  background-color: var(--pure-white) !important;
+  border: 1px solid var(--light-border) !important;
+  border-radius: 0.5rem;
+  overflow: hidden;
+  transition: transform 0.28s cubic-bezier(0.16, 1, 0.36, 1), border-color 0.2s ease, box-shadow 0.28s ease;
+}
+
+.gallery-card:hover,
+.gallery-card:focus-visible {
+  transform: translateY(-6px);
+  border-color: #0D2B24 !important;
+  box-shadow: 0 12px 26px rgba(13, 43, 36, 0.22) !important;
+  outline: none;
+}
+
+.gallery-card:hover .gallery-img {
+  transform: scale(1.07);
+}
+
+.gallery-card:hover .gallery-zoom-badge {
+  transform: scale(1.1);
+  background-color: #0D2B24;
+  color: #FFFFFF;
+}
+
+.gallery-thumb-wrap {
+  position: relative;
+  overflow: hidden;
+  background-color: #0D2B24;
+}
+
+.gallery-zoom-badge {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+  background-color: #FFFFFF;
+  color: #0D2B24;
+  border: 1px solid var(--light-border);
+  width: 32px;
+  height: 32px;
+  border-radius: 0.375rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.85rem;
+  transition: transform 0.22s ease, background-color 0.22s ease, color 0.22s ease;
+}
+
+.gallery-filter-btn {
+  background-color: #FFFFFF !important;
+  border: 1px solid #C7AE82 !important;
+  color: #0D2B24 !important;
+  font-weight: 600;
+}
+
+.gallery-filter-btn:hover {
+  background-color: #F7F5F0 !important;
+  border-color: #0D2B24 !important;
+  color: #0D2B24 !important;
+}
+
+.gallery-filter-btn.active {
+  background-color: #0D2B24 !important;
+  border-color: #0D2B24 !important;
+  color: #FFFFFF !important;
+}
+
+#about .gallery-filter-btn.active {
+  background-color: #D8C39E !important;
+  border-color: #D8C39E !important;
+  color: #0D2B24 !important;
+}
+
+.lightbox-stage {
+  background-color: #0D2B24;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 280px;
+  max-height: 68vh;
+  position: relative;
+}
+
+.lightbox-stage img {
+  max-height: 65vh;
+  max-width: 100%;
+  width: auto;
+  object-fit: contain;
+}
+
+@keyframes lightboxPop {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.lightbox-pop {
+  animation: lightboxPop 0.28s cubic-bezier(0.16, 1, 0.36, 1) forwards;
+}
+
+.about-img {
+  width: 100%;
+  height: 380px;
+  object-fit: cover;
+  border-radius: 0.5rem;
+  border: 1px solid var(--light-border);
+  cursor: pointer;
+  transition: transform 0.45s cubic-bezier(0.16, 1, 0.36, 1), box-shadow 0.28s ease;
+}
+
+.about-img:hover {
+  transform: scale(1.025);
+  box-shadow: 0 12px 24px rgba(13, 43, 36, 0.22) !important;
+}
+
+/* Interactive Room & Facility Cards */
+.room-card {
+  transition: transform 0.28s cubic-bezier(0.16, 1, 0.36, 1), border-color 0.2s ease, box-shadow 0.28s ease;
+}
+
+.room-card:hover {
+  transform: translateY(-6px);
+  border-color: #0D2B24 !important;
+  box-shadow: 0 12px 26px rgba(13, 43, 36, 0.22) !important;
+}
+
+.room-img-wrap {
+  position: relative;
+  cursor: pointer;
+  overflow: hidden;
+}
+
+.room-img-wrap .card-img-room {
+  transition: transform 0.45s cubic-bezier(0.16, 1, 0.36, 1);
+}
+
+.room-card:hover .room-img-wrap .card-img-room {
+  transform: scale(1.06);
+}
+
+.room-card:hover .gallery-zoom-badge {
+  transform: scale(1.1);
+  background-color: #0D2B24;
+  color: #FFFFFF;
+}
+
+.facility-card {
+  cursor: pointer;
+  transition: transform 0.26s cubic-bezier(0.16, 1, 0.36, 1), border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.26s ease;
+}
+
+.facility-card i {
+  display: inline-block;
+  transition: transform 0.26s cubic-bezier(0.16, 1, 0.36, 1);
+}
+
+.facility-card:hover,
+.facility-card:focus-visible {
+  transform: translateY(-5px);
+  border-color: #D8C39E !important;
+  box-shadow: 0 10px 22px rgba(13, 43, 36, 0.22) !important;
+  outline: none;
+}
+
+.facility-card:hover i,
+.facility-card.active i {
+  transform: scale(1.15) rotate(-4deg);
+}
+
+.facility-card.active {
+  background-color: #D8C39E !important;
+  border-color: #FFFFFF !important;
+}
+
+/* Rich Scroll-Reveal & Filter Animations */
+@keyframes fadeInSoft {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.fade-in-soft {
+  animation: fadeInSoft 0.32s cubic-bezier(0.16, 1, 0.36, 1) forwards;
+}
+
+.reveal-item {
+  opacity: 0;
+  transform: translateY(28px) scale(0.97);
+  transition: opacity 0.6s cubic-bezier(0.16, 1, 0.36, 1), transform 0.6s cubic-bezier(0.16, 1, 0.36, 1);
+  will-change: opacity, transform;
+}
+
+.reveal-item.reveal-left {
+  transform: translateX(-26px);
+}
+
+.reveal-item.reveal-right {
+  transform: translateX(26px);
+}
+
+.reveal-item.reveal-visible {
+  opacity: 1;
+  transform: translate(0, 0) scale(1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal-item,
+  .fade-in-soft,
+  .lightbox-pop,
+  .room-card,
+  .gallery-card,
+  .facility-card,
+  .about-img,
+  .gallery-img,
+  .hero-banner .badge,
+  .hero-banner h1,
+  .hero-banner p.lead,
+  .hero-banner .d-flex,
+  .hero-banner .btn-primary,
+  .hero-banner .btn-primary::after,
+  .hero-banner .badge.bg-primary::after,
+  .btn-primary::after,
+  .section-emerald::after,
+  .section-champagne .badge.bg-primary::after,
+  footer::after,
+  .navbar::after,
+  .booking-floating-box {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+/* FAQ Accordion Theme (Solid Colours Only) */
+.accordion-item {
+  background-color: var(--pure-white) !important;
+  border-color: var(--light-border) !important;
+}
+
+.accordion-button {
+  background-color: var(--pure-white) !important;
+  color: var(--text-dark) !important;
+  font-weight: 600;
+}
+
+.accordion-button:not(.collapsed) {
+  background-color: #D8C39E !important;
+  color: #0D2B24 !important;
+  box-shadow: none !important;
+}
+
+.accordion-button:focus {
+  border-color: #0D2B24 !important;
+  box-shadow: 0 0 0 0.2rem rgba(13, 43, 36, 0.2) !important;
+}
+
+/* Back to Top Floating Button */
+.back-to-top-btn {
+  position: fixed;
+  right: 20px;
+  bottom: 24px;
+  width: 42px;
+  height: 42px;
+  border-radius: 0.5rem;
+  border: 1px solid #D8C39E !important;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 1035;
+}
+
+/* Footer: Glossy Deep Royal Emerald (#0D2B24) with Specular Rim */
+footer {
+  position: relative;
+  overflow: hidden;
+  background-color: #0D2B24 !important;
+  color: #FFFFFF !important;
+  border-top: 1px solid rgba(216, 195, 158, 0.28) !important;
+  box-shadow: inset 0 2px 0 rgba(255, 255, 255, 0.22);
+}
+
+footer h6 {
+  color: #FFFFFF !important;
+}
+
+footer p,
+footer li,
+footer span {
+  color: #EAE6DC !important;
+}
+
+footer a.text-secondary,
+footer button.text-secondary {
+  color: #D8C39E !important;
+  transition: color 0.15s ease-in-out;
+}
+
+footer a.text-secondary:hover,
+footer button.text-secondary:hover {
+  color: #FFFFFF !important;
+}
+
+/* Modals */
+.modal-content {
+  background-color: var(--pure-white) !important;
+  border: 1px solid var(--light-border) !important;
+  border-radius: 0.6rem;
+}
+
+.modal-header {
+  background-color: var(--soft-off-white) !important;
+  border-bottom: 1px solid var(--light-border) !important;
+}
+
+.map-embed-wrap {
+  height: 320px;
+}
+
+/* Mobile Responsive Optimizations (< 768px) */
+@media (max-width: 767.98px) {
+  body {
+    padding-bottom: 72px; /* Prevent sticky mobile action bar from covering content */
+  }
+
+  .map-embed-wrap {
+    height: 240px;
+  }
+
+  /* Prevent iOS Safari automatic input zoom */
+  input, select, textarea, .form-control, .form-select {
+    font-size: 16px !important;
+  }
+
+  /* Hero Section Mobile */
+  .hero-banner {
+    padding: 4.25rem 1rem 3.25rem;
+  }
+
+  .hero-banner h1 {
+    font-size: 1.85rem;
+    line-height: 1.25;
+  }
+
+  .hero-banner p.lead {
+    font-size: 0.95rem;
+    margin-bottom: 1.25rem;
+  }
+
+  .hero-banner .btn-lg {
+    padding: 0.65rem 1.25rem;
+    font-size: 0.95rem;
+    width: 100%;
+  }
+
+  /* Quick Bar on Mobile */
+  .booking-floating-box {
+    margin-top: -1.25rem;
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+  }
+
+  /* Image heights for mobile screens */
+  .about-img {
+    height: 240px;
+  }
+
+  .gallery-img {
+    height: 140px;
+  }
+
+  .card-img-room {
+    height: 190px;
+  }
+
+  .back-to-top-btn {
+    bottom: 78px;
+    right: 14px;
+  }
+}
+
+/* ==========================================================================
+   Print Styles: Strictly 1 Single Official Voucher Page (No Blank Pages)
+   ========================================================================== */
+@media print {
+  /* 1. Remove all website background sections and footers completely from flow */
+  nav,
+  header,
+  section,
+  footer,
+  .booking-floating-box,
+  .fixed-bottom,
+  .modal-backdrop,
+  #manageBookingModal,
+  #galleryLightboxModal,
+  .back-to-top-btn {
+    display: none !important;
+  }
+
+  /* 2. Reset html & body layout to eliminate extra page heights */
+  html, body, body.modal-open {
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #ffffff !important;
+    color: #0D2B24 !important;
+    height: auto !important;
+    min-height: auto !important;
+    overflow: visible !important;
+  }
+
+  /* 3. Static Modal Layout */
+  #bookingModal {
+    position: static !important;
+    display: block !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    width: 100% !important;
+    height: auto !important;
+    min-height: auto !important;
+    overflow: visible !important;
+  }
+
+  #bookingModal .modal-dialog {
+    position: static !important;
+    transform: none !important;
+    margin: 0 auto !important;
+    max-width: 100% !important;
+    width: 100% !important;
+    padding: 0 !important;
+  }
+
+  #bookingModal .modal-content {
+    border: none !important;
+    box-shadow: none !important;
+    background: transparent !important;
+    padding: 0 !important;
+  }
+
+  #bookingModal .modal-body {
+    padding: 0 !important;
+  }
+
+  /* 4. Hide all UI controls, headers, buttons & instruction texts */
+  .modal-header,
+  .modal-footer,
+  #bookingFormPane,
+  #bookingSuccessPane > *:not(.voucher-card),
+  .btn {
+    display: none !important;
+  }
+
+  #bookingSuccessPane {
+    display: block !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  /* 5. Clean, Professional 1-Page Voucher Ticket */
+  .voucher-card {
+    display: block !important;
+    visibility: visible !important;
+    border: 2px solid #0D2B24 !important;
+    border-radius: 8px !important;
+    box-shadow: none !important;
+    width: 100% !important;
+    max-width: 620px !important;
+    margin: 0 auto !important;
+    padding: 24px !important;
+    background: #ffffff !important;
+    color: #0D2B24 !important;
+    page-break-inside: avoid !important;
+    break-inside: avoid !important;
+    page-break-before: avoid !important;
+    break-before: avoid !important;
+    page-break-after: avoid !important;
+    break-after: avoid !important;
+  }
+
+  /* 6. Page Rule: Auto Size, Zero extra pages */
+  @page {
+    size: A4 portrait;
+    margin: 15mm 10mm;
+  }
+}
+  </style>
+</head>
+<body class="bg-light" style="font-family: 'Plus Jakarta Sans', sans-serif;">
+
+  <!-- ==========================================================================
+       Sticky Bootstrap Navbar (#0D2B24)
+       ========================================================================== -->
+  <nav class="navbar navbar-expand-lg navbar-dark sticky-top border-bottom shadow-sm">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2 fw-bold text-primary" href="#home">
+        <span class="p-2 bg-primary text-white rounded"><i class="fa-solid fa-hotel"></i></span>
+        <span>Hotel Ajanta</span>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-2 gap-lg-2 gap-xl-3 pt-2 pt-lg-0">
+          <li class="nav-item"><a class="nav-link fw-semibold" href="#home"><i class="fa-solid fa-house me-1 text-primary"></i>Home</a></li>
+          <li class="nav-item"><a class="nav-link fw-semibold" href="#about"><i class="fa-solid fa-circle-info me-1 text-primary"></i>About</a></li>
+          <li class="nav-item"><a class="nav-link fw-semibold" href="#rooms"><i class="fa-solid fa-bed me-1 text-primary"></i>Rooms</a></li>
+          <li class="nav-item"><a class="nav-link fw-semibold" href="#facilities"><i class="fa-solid fa-bell-concierge me-1 text-primary"></i>Facilities</a></li>
+          <li class="nav-item"><a class="nav-link fw-semibold" href="#gallery"><i class="fa-solid fa-images me-1 text-primary"></i>Gallery</a></li>
+          <li class="nav-item"><a class="nav-link fw-semibold" href="#contact"><i class="fa-solid fa-location-dot me-1 text-primary"></i>Contact</a></li>
+          <li class="nav-item"><a class="nav-link fw-semibold" href="#faq"><i class="fa-solid fa-circle-question me-1 text-primary"></i>FAQ</a></li>
+          <li class="nav-item ms-lg-1">
+            <button type="button" class="btn btn-secondary btn-sm px-3 py-2" data-bs-toggle="modal" data-bs-target="#manageBookingModal">
+              <i class="fa-solid fa-ticket me-1 text-primary"></i> My Booking
+            </button>
+          </li>
+          <li class="nav-item">
+            <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#bookingModal" onclick="calculateBookingPrice()">
+              <i class="fa-brands fa-whatsapp me-1"></i> Book Now
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ==========================================================================
+       Hero Section (Direct Clear Room Photo, Zero Colour Overlay)
+       ========================================================================== -->
+  <section id="home" class="hero-banner">
+    <div class="container position-relative text-center" style="z-index: 2; max-width: 820px;">
+      <span class="badge bg-primary text-uppercase px-3 py-2 mb-3 fw-bold"><i class="fa-solid fa-location-dot me-1"></i> Gulalwadi Circle, Mumbai • Maharashtra</span>
+      <h1 class="display-4 fw-bold text-white mb-3">A Comfortable &amp; Central Stay at Hotel Ajanta</h1>
+      <p class="lead text-light mb-4">
+        Located at 542, Gulalwadi Circle in Mumbai. Air-conditioned family rooms, 24-hour front desk, free Wi-Fi, room service, and nearby private parking at honest rates.
+      </p>
+      <div class="d-flex justify-content-center gap-3 flex-wrap">
+        <button type="button" class="btn btn-primary btn-lg" data-bs-toggle="modal" data-bs-target="#bookingModal" onclick="calculateBookingPrice()">
+          <i class="fa-brands fa-whatsapp me-1"></i> Book via WhatsApp
+        </button>
+        <a href="#rooms" class="btn btn-secondary btn-lg">
+          <i class="fa-solid fa-bed me-1"></i> View Rooms
+        </a>
+        <a href="tel:+919136121289" class="btn btn-secondary btn-lg">
+          <i class="fa-solid fa-phone me-1 text-primary"></i> Call Reception
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       Quick Booking Bar + Easy 3-Step Flow
+       ========================================================================== -->
+  <div class="container booking-floating-box">
+    <div class="card border shadow-sm p-3">
+      <div class="row g-2 align-items-end">
+        <div class="col-6 col-md-3">
+          <label class="form-label small fw-bold mb-1" for="quickCheckin"><i class="fa-regular fa-calendar me-1 text-primary"></i> Check-In</label>
+          <input type="date" id="quickCheckin" class="form-control form-control-sm" onchange="updateQuickBarEstimate()">
+        </div>
+        <div class="col-6 col-md-3">
+          <label class="form-label small fw-bold mb-1" for="quickCheckout"><i class="fa-regular fa-calendar-check me-1 text-primary"></i> Check-Out</label>
+          <input type="date" id="quickCheckout" class="form-control form-control-sm" onchange="updateQuickBarEstimate()">
+        </div>
+        <div class="col-6 col-md-2">
+          <label class="form-label small fw-bold mb-1" for="quickRoom"><i class="fa-solid fa-bed me-1 text-primary"></i> Room Type</label>
+          <select id="quickRoom" class="form-select form-select-sm" onchange="updateQuickBarEstimate()">
+            <option value="1900" selected>Deluxe Room</option>
+            <option value="2400">Standard Triple</option>
+            <option value="3300">Standard Quadruple</option>
+          </select>
+        </div>
+        <div class="col-6 col-md-2">
+          <label class="form-label small fw-bold mb-1" for="quickGuests"><i class="fa-solid fa-users me-1 text-primary"></i> Guests</label>
+          <select id="quickGuests" class="form-select form-select-sm">
+            <option value="1">1 Person</option>
+            <option value="2" selected>2 Persons</option>
+            <option value="3">3 Persons</option>
+            <option value="4">4 Persons</option>
+          </select>
+        </div>
+        <div class="col-12 col-md-2">
+          <div id="quickEstimateBadge" class="small text-primary fw-bold text-center mb-1">2 Nights • ₹3,800</div>
+          <button type="button" class="btn btn-primary btn-sm w-100 py-2 fw-semibold" onclick="syncQuickBarAndOpen()">
+            <i class="fa-brands fa-whatsapp me-1"></i> Check &amp; Book
+          </button>
+        </div>
+      </div>
+
+      <!-- Easy 3-Step Booking Strip -->
+      <div class="border-top mt-3 pt-2 d-flex flex-wrap justify-content-around align-items-center gap-2 small text-muted text-center">
+        <span><i class="fa-solid fa-1 text-primary me-1"></i> <i class="fa-regular fa-calendar-check text-primary me-1"></i> Pick Dates &amp; Room</span>
+        <i class="fa-solid fa-arrow-right text-primary d-none d-md-inline"></i>
+        <span><i class="fa-solid fa-2 text-primary me-1"></i> <i class="fa-brands fa-whatsapp text-primary me-1"></i> Send Instant WhatsApp Voucher</span>
+        <i class="fa-solid fa-arrow-right text-primary d-none d-md-inline"></i>
+        <span><i class="fa-solid fa-3 text-primary me-1"></i> <i class="fa-solid fa-wallet text-primary me-1"></i> Pay at Hotel (Cash / UPI)</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       About Section (#0D2B24 Deep Royal Emerald)
+       ========================================================================== -->
+  <section id="about" class="py-5 section-emerald">
+    <div class="container py-4">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-6">
+          <span class="badge bg-primary-subtle text-primary fw-bold text-uppercase px-2 py-1 mb-2"><i class="fa-solid fa-hotel me-1"></i> About Hotel Ajanta</span>
+          <h2 class="fw-bold mb-3">Comfort &amp; Convenience at Gulalwadi Circle, Mumbai</h2>
+
+          <!-- Interactive About Info Tabs -->
+          <div class="d-flex flex-wrap gap-2 mb-3" role="tablist">
+            <button type="button" class="btn btn-sm gallery-filter-btn active" onclick="switchAboutTab('overview', this)">
+              <i class="fa-solid fa-hotel me-1"></i> Overview
+            </button>
+            <button type="button" class="btn btn-sm gallery-filter-btn" onclick="switchAboutTab('rules', this)">
+              <i class="fa-solid fa-clipboard-check me-1"></i> Check-In &amp; Rules
+            </button>
+            <button type="button" class="btn btn-sm gallery-filter-btn" onclick="switchAboutTab('nearby', this)">
+              <i class="fa-solid fa-location-arrow me-1"></i> Nearby Mumbai
+            </button>
+          </div>
+
+          <div id="aboutTabOverview" class="about-tab-pane">
+            <p class="text-muted">
+              Well set in the heart of South Mumbai at <strong>542, Gulalwadi Circle</strong> (Mumbai 400004), <strong>Hotel Ajanta</strong> is a 3-star family-friendly property offering clean, comfortable stays near iconic city landmarks and business hubs.
+            </p>
+            <p class="text-muted mb-4">
+              Ideal for families and travelers exploring Mumbai. Our rooms feature air-conditioning, private bathrooms with showers and free toiletries, flat-screen TVs, wardrobes, free Wi-Fi across all areas, room service, and a 24-hour front desk with English and Hindi-speaking staff.
+            </p>
+          </div>
+
+          <div id="aboutTabRules" class="about-tab-pane d-none">
+            <div class="card p-3 mb-4 border shadow-sm">
+              <ul class="list-unstyled small mb-0 d-flex flex-column gap-2">
+                <li><i class="fa-solid fa-clock text-primary me-2"></i><strong>Check-In:</strong> 24-Hour Front Desk (Please share arrival time) &nbsp;|&nbsp; <strong>Check-Out:</strong> 10:00 AM – 11:00 AM</li>
+                <li><i class="fa-solid fa-id-card text-primary me-2"></i><strong>ID Proof:</strong> Valid Government photo ID mandatory for all guests (Minimum check-in age: 18).</li>
+                <li><i class="fa-solid fa-ban text-danger me-2"></i><strong class="text-danger">House Policy:</strong> Unmarried couples, pets, and parties/events are not allowed.</li>
+                <li><i class="fa-solid fa-wallet text-primary me-2"></i><strong>Payment:</strong> Pay easily at the hotel reception (Cash or UPI).</li>
+              </ul>
+            </div>
+          </div>
+
+          <div id="aboutTabNearby" class="about-tab-pane d-none">
+            <div class="card p-3 mb-4 border shadow-sm">
+              <ul class="list-unstyled small mb-0 d-flex flex-column gap-2">
+                <li><i class="fa-solid fa-tree text-primary me-2"></i><strong>Khetwadi Garden &amp; Mumbadevi Park:</strong> 450 m – 550 m walk</li>
+                <li><i class="fa-solid fa-train text-primary me-2"></i><strong>Masjid &amp; Charni Road Stations:</strong> 1.4 km – 2.5 km</li>
+                <li><i class="fa-solid fa-umbrella-beach text-primary me-2"></i><strong>Girgaum Chowpatty &amp; Marine Drive:</strong> 2.4 km – 2.9 km</li>
+                <li><i class="fa-solid fa-landmark text-primary me-2"></i><strong>Flora Fountain &amp; Gateway of India:</strong> 3.1 km – 4.6 km</li>
+                <li><i class="fa-solid fa-plane text-primary me-2"></i><strong>Chhatrapati Shivaji Int'l Airport (BOM):</strong> 16 km</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="row g-3">
+            <div class="col-sm-6 d-flex align-items-center gap-3">
+              <span class="p-2 bg-primary-subtle rounded"><i class="fa-solid fa-wifi text-primary"></i></span>
+              <div>
+                <div class="fw-bold small">Free Wi-Fi</div>
+                <div class="text-muted small">Available in all areas</div>
+              </div>
+            </div>
+            <div class="col-sm-6 d-flex align-items-center gap-3">
+              <span class="p-2 bg-primary-subtle rounded"><i class="fa-solid fa-bell-concierge text-primary"></i></span>
+              <div>
+                <div class="fw-bold small">Room Service</div>
+                <div class="text-muted small">In-room support &amp; wake-up</div>
+              </div>
+            </div>
+            <div class="col-sm-6 d-flex align-items-center gap-3">
+              <span class="p-2 bg-primary-subtle rounded"><i class="fa-solid fa-clock text-primary"></i></span>
+              <div>
+                <div class="fw-bold small">24/7 Front Desk</div>
+                <div class="text-muted small">English &amp; Hindi staff</div>
+              </div>
+            </div>
+            <div class="col-sm-6 d-flex align-items-center gap-3">
+              <span class="p-2 bg-primary-subtle rounded"><i class="fa-solid fa-square-parking text-primary"></i></span>
+              <div>
+                <div class="fw-bold small">Private Parking</div>
+                <div class="text-muted small">Nearby parking (₹200/day)</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-6">
+          <div class="position-relative">
+            <img src="assets/images/deluxe-swing.jpg" alt="Hotel Ajanta Mumbai Guest Room" class="about-img shadow-sm border" onclick="openSingleImageLightbox('assets/images/deluxe-swing.jpg', 'Hotel Ajanta — Deluxe Room View', '1900')">
+            <button type="button" class="btn btn-secondary btn-sm position-absolute bottom-0 end-0 m-3 shadow-sm" onclick="openSingleImageLightbox('assets/images/deluxe-swing.jpg', 'Hotel Ajanta — Deluxe Room View', '1900')">
+              <i class="fa-solid fa-expand me-1 text-primary"></i> View Photo
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       Rooms & Rates Section (#D8C39E Warm Champagne Gold)
+       ========================================================================== -->
+  <section id="rooms" class="py-5 section-champagne border-top border-bottom">
+    <div class="container py-4">
+      <div class="text-center mb-4">
+        <span class="badge bg-primary text-uppercase px-3 py-1 mb-2 fw-bold"><i class="fa-solid fa-bed me-1"></i> Our Rooms</span>
+        <h2 class="fw-bold">Air-Conditioned Double, Triple &amp; Family Rooms</h2>
+        <p class="text-muted mb-3">Compare prices live by stay nights, filter rooms, or click any photo to inspect.</p>
+
+        <!-- Interactive Room Filter + Stay Duration Calculator -->
+        <div class="d-flex flex-column flex-md-row justify-content-center align-items-center gap-3 mb-2">
+          <div class="d-flex flex-wrap justify-content-center gap-2" role="group" aria-label="Filter rooms">
+            <button type="button" class="btn btn-sm px-3 py-2 gallery-filter-btn active" onclick="filterRooms('all', this)"><i class="fa-solid fa-layer-group me-1"></i> All Rooms (3)</button>
+            <button type="button" class="btn btn-sm px-3 py-2 gallery-filter-btn" onclick="filterRooms('double', this)"><i class="fa-solid fa-bed me-1"></i> Deluxe Double</button>
+            <button type="button" class="btn btn-sm px-3 py-2 gallery-filter-btn" onclick="filterRooms('family', this)"><i class="fa-solid fa-users me-1"></i> Family (Triple &amp; Quad)</button>
+          </div>
+
+          <div class="bg-white border rounded px-3 py-1 d-inline-flex align-items-center gap-2 shadow-sm">
+            <span class="small fw-semibold text-muted"><i class="fa-regular fa-moon me-1 text-primary"></i>Calculate Stay:</span>
+            <button type="button" class="btn btn-secondary btn-sm px-2 py-0 fw-bold" onclick="adjustStayNights(-1)" aria-label="Decrease nights">-</button>
+            <span id="roomStayNightsLabel" class="small fw-bold text-primary px-1">1 Night</span>
+            <button type="button" class="btn btn-secondary btn-sm px-2 py-0 fw-bold" onclick="adjustStayNights(1)" aria-label="Increase nights">+</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="row g-4" id="roomsGrid">
+        <!-- Room 1: Deluxe Room -->
+        <div class="col-md-4 room-item" data-room-type="double">
+          <div class="card room-card h-100 shadow-sm border">
+            <div class="room-img-wrap" onclick="openSingleImageLightbox('assets/images/room-compact.jpg', 'Deluxe Room — ₹1,900 / night', '1900')">
+              <img src="assets/images/room-compact.jpg" alt="Deluxe Room at Hotel Ajanta Mumbai" class="card-img-top card-img-room">
+              <span class="gallery-zoom-badge" title="View Room Photo"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+            </div>
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title fw-bold">Deluxe Room</h5>
+              <div class="room-card-price text-primary fw-bold fs-4 mb-1" data-price="1900">₹1,900 <span class="fs-6 text-muted fw-normal">/ night</span></div>
+              <div class="room-stay-total small fw-semibold text-muted mb-2" data-unit-price="1900">1 Night Stay: ₹1,900</div>
+              <p class="card-text text-muted small">11 m² non-smoking room with air conditioning, private shower bathroom, wardrobe, and flat-screen TV.</p>
+              <ul class="list-unstyled small text-muted border-top pt-2 mb-3 d-flex flex-column gap-1">
+                <li><i class="fa-solid fa-bed text-primary me-2"></i> 1 Double &amp; 2 Large Double Beds</li>
+                <li><i class="fa-solid fa-snowflake text-primary me-2"></i> Air Conditioning &amp; <i class="fa-solid fa-fan text-primary mx-1"></i> Fan</li>
+                <li><i class="fa-solid fa-bath text-primary me-2"></i> Private Shower &amp; Free Toiletries</li>
+                <li><i class="fa-solid fa-tv text-primary me-2"></i> Flat-Screen TV &amp; <i class="fa-solid fa-wifi text-primary mx-1"></i> Free Wi-Fi</li>
+              </ul>
+              <button type="button" class="btn btn-primary btn-sm mt-auto w-100 fw-semibold" onclick="openBookingWithStay('1900')">
+                <i class="fa-brands fa-whatsapp me-1"></i> Book on WhatsApp
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Room 2: Standard Triple Room -->
+        <div class="col-md-4 room-item" data-room-type="family">
+          <div class="card room-card h-100 shadow-sm border">
+            <div class="room-img-wrap" onclick="openSingleImageLightbox('assets/images/triple-room.jpg', 'Standard Triple Room — ₹2,400 / night', '2400')">
+              <img src="assets/images/triple-room.jpg" alt="Standard Triple Room at Hotel Ajanta Mumbai" class="card-img-top card-img-room">
+              <span class="gallery-zoom-badge" title="View Room Photo"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+            </div>
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title fw-bold">Standard Triple Room</h5>
+              <div class="room-card-price text-primary fw-bold fs-4 mb-1" data-price="2400">₹2,400 <span class="fs-6 text-muted fw-normal">/ night</span></div>
+              <div class="room-stay-total small fw-semibold text-muted mb-2" data-unit-price="2400">1 Night Stay: ₹2,400</div>
+              <p class="card-text text-muted small">14 m² triple room featuring 1 single bed and 1 large double bed, air conditioning, and private bathroom.</p>
+              <ul class="list-unstyled small text-muted border-top pt-2 mb-3 d-flex flex-column gap-1">
+                <li><i class="fa-solid fa-bed text-primary me-2"></i> 1 Single &amp; 1 Large Double Bed</li>
+                <li><i class="fa-solid fa-snowflake text-primary me-2"></i> Air Conditioning &amp; Ceiling Fan</li>
+                <li><i class="fa-solid fa-bath text-primary me-2"></i> Private Shower, Towels &amp; Toiletries</li>
+                <li><i class="fa-solid fa-tv text-primary me-2"></i> Flat-Screen TV &amp; Free Wi-Fi</li>
+              </ul>
+              <button type="button" class="btn btn-primary btn-sm mt-auto w-100 fw-semibold" onclick="openBookingWithStay('2400')">
+                <i class="fa-brands fa-whatsapp me-1"></i> Book on WhatsApp
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Room 3: Standard Quadruple Room -->
+        <div class="col-md-4 room-item" data-room-type="family">
+          <div class="card room-card h-100 shadow-sm border">
+            <div class="room-img-wrap" onclick="openSingleImageLightbox('assets/images/quadruple-room.jpg', 'Standard Quadruple Room — ₹3,300 / night', '3300')">
+              <img src="assets/images/quadruple-room.jpg" alt="Standard Quadruple Room at Hotel Ajanta Mumbai" class="card-img-top card-img-room">
+              <span class="gallery-zoom-badge" title="View Room Photo"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+            </div>
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title fw-bold">Standard Quadruple Room</h5>
+              <div class="room-card-price text-primary fw-bold fs-4 mb-1" data-price="3300">₹3,300 <span class="fs-6 text-muted fw-normal">/ night</span></div>
+              <div class="room-stay-total small fw-semibold text-muted mb-2" data-unit-price="3300">1 Night Stay: ₹3,300</div>
+              <p class="card-text text-muted small">14 m² family room with 3 beds (2 singles + 1 large double), wardrobe, ironing facilities, and AC.</p>
+              <ul class="list-unstyled small text-muted border-top pt-2 mb-3 d-flex flex-column gap-1">
+                <li><i class="fa-solid fa-bed text-primary me-2"></i> 2 Single &amp; 1 Large Double Bed</li>
+                <li><i class="fa-solid fa-snowflake text-primary me-2"></i> Air Conditioning &amp; Ceiling Fan</li>
+                <li><i class="fa-solid fa-couch text-primary me-2"></i> Wardrobe, Clothes Rack &amp; Ironing</li>
+                <li><i class="fa-solid fa-wifi text-primary me-2"></i> Flat-Screen TV &amp; Free Wi-Fi</li>
+              </ul>
+              <button type="button" class="btn btn-primary btn-sm mt-auto w-100 fw-semibold" onclick="openBookingWithStay('3300')">
+                <i class="fa-brands fa-whatsapp me-1"></i> Book on WhatsApp
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hotel Guest & Couple Policy Notice -->
+      <div class="alert bg-white border shadow-sm mt-4 p-3 d-flex align-items-center gap-3">
+        <span class="p-2 bg-danger-subtle text-danger rounded"><i class="fa-solid fa-circle-exclamation fs-5"></i></span>
+        <div class="small">
+          <strong class="text-dark d-block mb-1">Important Hotel Policy &amp; House Rules:</strong>
+          <span class="text-dark fw-semibold">• <span class="text-danger">Unmarried couples are strictly not allowed.</span> Only families, married couples, and corporate/solo travelers are permitted.</span><br>
+          <span class="text-muted">• Original Government photo ID (Aadhaar, Passport, or Driving License) is mandatory for all adult guests at check-in (min. age 18). Pets &amp; parties are not allowed.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       Facilities Section (#0D2B24 Deep Royal Emerald)
+       ========================================================================== -->
+  <section id="facilities" class="py-5 section-emerald">
+    <div class="container py-4">
+      <div class="text-center mb-5">
+        <span class="badge bg-primary-subtle text-primary fw-bold text-uppercase px-2 py-1 mb-2"><i class="fa-solid fa-star me-1"></i> Amenities</span>
+        <h2 class="fw-bold">Hotel Facilities &amp; Services</h2>
+        <p class="text-muted">Click any facility below to view details for your stay.</p>
+      </div>
+
+      <div class="row g-3 g-lg-4">
+        <div class="col-6 col-lg-3">
+          <div class="card facility-card active h-100 text-center p-3 border shadow-sm" role="button" tabindex="0" onclick="selectFacility('roomservice', this)">
+            <div class="text-primary fs-2 mb-2"><i class="fa-solid fa-bell-concierge"></i></div>
+            <h6 class="fw-bold">Room Service</h6>
+            <p class="text-muted small mb-0">Attentive room service, ironing facilities, and wake-up support.</p>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3">
+          <div class="card facility-card h-100 text-center p-3 border shadow-sm" role="button" tabindex="0" onclick="selectFacility('desk', this)">
+            <div class="text-primary fs-2 mb-2"><i class="fa-solid fa-clock"></i></div>
+            <h6 class="fw-bold">24/7 Front Desk</h6>
+            <p class="text-muted small mb-0">Round-the-clock reception with English &amp; Hindi-speaking staff.</p>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3">
+          <div class="card facility-card h-100 text-center p-3 border shadow-sm" role="button" tabindex="0" onclick="selectFacility('ac', this)">
+            <div class="text-primary fs-2 mb-2"><i class="fa-solid fa-snowflake"></i></div>
+            <h6 class="fw-bold">AC &amp; Free Wi-Fi</h6>
+            <p class="text-muted small mb-0">Air-conditioned non-smoking rooms with flat-screen TVs &amp; Wi-Fi.</p>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3">
+          <div class="card facility-card h-100 text-center p-3 border shadow-sm" role="button" tabindex="0" onclick="selectFacility('parking', this)">
+            <div class="text-primary fs-2 mb-2"><i class="fa-solid fa-square-parking"></i></div>
+            <h6 class="fw-bold">Private Parking</h6>
+            <p class="text-muted small mb-0">Nearby private parking available (₹200/day, no reservation needed).</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive Facility Details Panel -->
+      <div class="card mt-4 p-3 p-sm-4 border shadow-sm" id="facilityDetailPanel">
+        <div class="d-flex flex-column flex-sm-row align-items-sm-center justify-content-between gap-2">
+          <div class="d-flex align-items-start gap-3">
+            <span class="p-2 bg-primary-subtle text-primary rounded fs-5"><i id="facilityDetailIcon" class="fa-solid fa-bell-concierge"></i></span>
+            <div>
+              <h6 class="fw-bold mb-1" id="facilityDetailTitle">In-Room Service &amp; Wake-Up Support</h6>
+              <p class="text-muted small mb-0" id="facilityDetailDesc">Attentive room service, daily linen upkeep, ironing facilities, and wake-up call assistance so business and family guests enjoy a hassle-free stay in South Mumbai.</p>
+            </div>
+          </div>
+          <button type="button" class="btn btn-primary btn-sm text-nowrap fw-semibold align-self-stretch align-self-sm-center" data-bs-toggle="modal" data-bs-target="#bookingModal" onclick="calculateBookingPrice()">
+            <i class="fa-regular fa-calendar-check me-1"></i> Book a Stay
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       Photo Gallery (#D8C39E Warm Champagne Gold)
+       ========================================================================== -->
+  <section id="gallery" class="py-5 section-champagne border-top border-bottom">
+    <div class="container py-4">
+      <div class="text-center mb-4">
+        <span class="badge bg-primary text-uppercase px-3 py-1 mb-2 fw-bold"><i class="fa-solid fa-camera me-1"></i> Photo Tour</span>
+        <h2 class="fw-bold">Interactive Photo Gallery</h2>
+        <p class="text-muted mb-3">Click any photo to view full size, or filter by room type.</p>
+
+        <!-- Category Filter Buttons -->
+        <div class="d-flex justify-content-center flex-wrap gap-2" role="group" aria-label="Gallery category filter">
+          <button type="button" class="btn btn-sm px-3 py-2 gallery-filter-btn active" onclick="filterGallery('all', this)">
+            <i class="fa-solid fa-images me-1"></i> All Photos (9)
+          </button>
+          <button type="button" class="btn btn-sm px-3 py-2 gallery-filter-btn" onclick="filterGallery('deluxe', this)">
+            <i class="fa-solid fa-crown me-1"></i> Deluxe Room
+          </button>
+          <button type="button" class="btn btn-sm px-3 py-2 gallery-filter-btn" onclick="filterGallery('standard', this)">
+            <i class="fa-solid fa-bed me-1"></i> Standard Rooms
+          </button>
+          <button type="button" class="btn btn-sm px-3 py-2 gallery-filter-btn" onclick="filterGallery('facilities', this)">
+            <i class="fa-solid fa-door-open me-1"></i> More Room Views
+          </button>
+        </div>
+      </div>
+
+      <div class="row g-2 g-sm-3" id="galleryGrid">
+        <div class="col-6 col-md-4 gallery-item" data-category="deluxe">
+          <div class="gallery-card shadow-sm h-100" role="button" tabindex="0" data-src="assets/images/room-compact.jpg" data-title="Deluxe Room — Double Bed &amp; AC" data-room="1900" onclick="openGalleryLightbox(this)">
+            <div class="gallery-thumb-wrap">
+              <img src="assets/images/room-compact.jpg" alt="Deluxe Room Double Bed and AC" class="gallery-img">
+              <span class="gallery-zoom-badge" title="View Full Size"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+            </div>
+            <div class="p-2 px-3 d-flex justify-content-between align-items-center bg-white border-top">
+              <span class="small fw-semibold text-dark text-truncate">Deluxe Room — Bed</span>
+              <span class="badge bg-primary-subtle text-primary ms-1">₹1,900</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 gallery-item" data-category="deluxe">
+          <div class="gallery-card shadow-sm h-100" role="button" tabindex="0" data-src="assets/images/deluxe-swing.jpg" data-title="Deluxe Room — Mirror &amp; Seating" data-room="1900" onclick="openGalleryLightbox(this)">
+            <div class="gallery-thumb-wrap">
+              <img src="assets/images/deluxe-swing.jpg" alt="Deluxe Room Mirror and Seating" class="gallery-img">
+              <span class="gallery-zoom-badge" title="View Full Size"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+            </div>
+            <div class="p-2 px-3 d-flex justify-content-between align-items-center bg-white border-top">
+              <span class="small fw-semibold text-dark text-truncate">Deluxe — Mirror View</span>
+              <span class="badge bg-primary-subtle text-primary ms-1">Deluxe</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 gallery-item" data-category="deluxe">
+          <div class="gallery-card shadow-sm h-100" role="button" tabindex="0" data-src="assets/images/deluxe-tv.jpg" data-title="Deluxe Room — Flat-Screen TV &amp; Interior" data-room="1900" onclick="openGalleryLightbox(this)">
+            <div class="gallery-thumb-wrap">
+              <img src="assets/images/deluxe-tv.jpg" alt="Deluxe Room Flat Screen TV" class="gallery-img">
+              <span class="gallery-zoom-badge" title="View Full Size"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+            </div>
+            <div class="p-2 px-3 d-flex justify-content-between align-items-center bg-white border-top">
+              <span class="small fw-semibold text-dark text-truncate">Deluxe — TV &amp; Decor</span>
+              <span class="badge bg-primary-subtle text-primary ms-1">Deluxe</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 gallery-item" data-category="standard">
+          <div class="gallery-card shadow-sm h-100" role="button" tabindex="0" data-src="assets/images/triple-room.jpg" data-title="Standard Triple Room — AC &amp; Window View" data-room="2400" onclick="openGalleryLightbox(this)">
+            <div class="gallery-thumb-wrap">
+              <img src="assets/images/triple-room.jpg" alt="Standard Triple Room with AC and TV" class="gallery-img">
+              <span class="gallery-zoom-badge" title="View Full Size"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+            </div>
+            <div class="p-2 px-3 d-flex justify-content-between align-items-center bg-white border-top">
+              <span class="small fw-semibold text-dark text-truncate">Standard Triple Room</span>
+              <span class="badge bg-primary-subtle text-primary ms-1">₹2,400</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 gallery-item" data-category="standard">
+          <div class="gallery-card shadow-sm h-100" role="button" tabindex="0" data-src="assets/images/triple-mirror.jpg" data-title="Standard Triple — Double Bed &amp; Mirror" data-room="2400" onclick="openGalleryLightbox(this)">
+            <div class="gallery-thumb-wrap">
+              <img src="assets/images/triple-mirror.jpg" alt="Standard Triple Room Double Bed and Mirror" class="gallery-img">
+              <span class="gallery-zoom-badge" title="View Full Size"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+            </div>
+            <div class="p-2 px-3 d-flex justify-content-between align-items-center bg-white border-top">
+              <span class="small fw-semibold text-dark text-truncate">Triple — Cozy Interior</span>
+              <span class="badge bg-primary-subtle text-primary ms-1">Triple</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 gallery-item" data-category="standard">
+          <div class="gallery-card shadow-sm h-100" role="button" tabindex="0" data-src="assets/images/quadruple-room.jpg" data-title="Standard Quadruple Room — Multi-Bed Family Unit" data-room="3300" onclick="openGalleryLightbox(this)">
+            <div class="gallery-thumb-wrap">
+              <img src="assets/images/quadruple-room.jpg" alt="Standard Quadruple Room with Multiple Beds" class="gallery-img">
+              <span class="gallery-zoom-badge" title="View Full Size"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+            </div>
+            <div class="p-2 px-3 d-flex justify-content-between align-items-center bg-white border-top">
+              <span class="small fw-semibold text-dark text-truncate">Quadruple Family Room</span>
+              <span class="badge bg-primary-subtle text-primary ms-1">₹3,300</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 gallery-item" data-category="facilities">
+          <div class="gallery-card shadow-sm h-100" role="button" tabindex="0" data-src="assets/images/room-seating.jpg" data-title="Guest Room — Seating &amp; Wardrobe" data-room="1900" onclick="openGalleryLightbox(this)">
+            <div class="gallery-thumb-wrap">
+              <img src="assets/images/room-seating.jpg" alt="Guest Room Seating Chairs" class="gallery-img">
+              <span class="gallery-zoom-badge" title="View Full Size"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+            </div>
+            <div class="p-2 px-3 d-flex justify-content-between align-items-center bg-white border-top">
+              <span class="small fw-semibold text-dark text-truncate">Room Seating View</span>
+              <span class="badge bg-primary-subtle text-primary ms-1">Room</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 gallery-item" data-category="facilities">
+          <div class="gallery-card shadow-sm h-100" role="button" tabindex="0" data-src="assets/images/lounge-area.jpg" data-title="Guest Lounge — Sofa Seating &amp; Table" data-room="2400" onclick="openGalleryLightbox(this)">
+            <div class="gallery-thumb-wrap">
+              <img src="assets/images/lounge-area.jpg" alt="Hotel Ajanta Guest Lounge Sofa Area" class="gallery-img">
+              <span class="gallery-zoom-badge" title="View Full Size"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+            </div>
+            <div class="p-2 px-3 d-flex justify-content-between align-items-center bg-white border-top">
+              <span class="small fw-semibold text-dark text-truncate">Guest Lounge Area</span>
+              <span class="badge bg-primary-subtle text-primary ms-1">Lounge</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 gallery-item" data-category="facilities">
+          <div class="gallery-card shadow-sm h-100" role="button" tabindex="0" data-src="assets/images/room-bath.jpg" data-title="Guest Room — AC &amp; Window View" data-room="1900" onclick="openGalleryLightbox(this)">
+            <div class="gallery-thumb-wrap">
+              <img src="assets/images/room-bath.jpg" alt="Hotel Ajanta AC Room and Window View" class="gallery-img">
+              <span class="gallery-zoom-badge" title="View Full Size"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+            </div>
+            <div class="p-2 px-3 d-flex justify-content-between align-items-center bg-white border-top">
+              <span class="small fw-semibold text-dark text-truncate">AC Room &amp; Window</span>
+              <span class="badge bg-primary-subtle text-primary ms-1">AC</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       Contact Section (#0D2B24 Deep Royal Emerald)
+       ========================================================================== -->
+  <section id="contact" class="py-5 section-emerald border-top">
+    <div class="container py-4">
+      <div class="text-center mb-5">
+        <span class="badge bg-primary-subtle text-primary fw-bold text-uppercase px-2 py-1 mb-2"><i class="fa-solid fa-headset me-1"></i> Location &amp; Inquiry</span>
+        <h2 class="fw-bold">Contact Hotel Ajanta</h2>
+        <p class="text-muted">Feel free to message, call, or follow Google Maps directions anytime.</p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-lg-6">
+          <div class="card h-100 p-4 border shadow-sm">
+            <h5 class="fw-bold mb-4"><i class="fa-solid fa-address-book text-primary me-2"></i>Hotel Contact &amp; Location Details</h5>
+            <div class="mb-3 d-flex align-items-start gap-3">
+              <span class="p-2 bg-primary-subtle rounded"><i class="fa-solid fa-location-dot text-primary"></i></span>
+              <div>
+                <strong>Address:</strong>
+                <p class="text-muted small mb-2">542, Gulalwadi Circle, Pathe Bapurao Marg, Girgaon, Mumbai, Maharashtra 400004, India</p>
+                <div class="d-flex flex-wrap gap-2">
+                  <a href="https://www.google.com/maps/search/?api=1&query=18.9566658,72.8281651" target="_blank" rel="noopener" class="btn btn-secondary btn-sm py-1 px-2">
+                    <i class="fa-solid fa-diamond-turn-right me-1 text-primary"></i> Open Map
+                  </a>
+                  <button type="button" class="btn btn-outline-primary btn-sm py-1 px-2" onclick="copyHotelText('542, Gulalwadi Circle, Mumbai, Maharashtra 400004, India', this)">
+                    <i class="fa-regular fa-copy me-1"></i> Copy Address
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="mb-3 d-flex align-items-start gap-3">
+              <span class="p-2 bg-primary-subtle rounded"><i class="fa-solid fa-route text-primary"></i></span>
+              <div>
+                <strong>Key Distances (Click for Route):</strong>
+                <p class="text-muted small mb-1">• 1.4 km from Masjid Station &amp; 2.5 km from Charni Road Station</p>
+                <p class="text-muted small mb-1">• 2.9 km from Girgaum Chowpatty Beach &amp; 2.4 km from Marine Drive</p>
+                <p class="text-muted small mb-2">• 16 km from Chhatrapati Shivaji Maharaj Int'l Airport (BOM)</p>
+                <div class="d-flex flex-wrap gap-1">
+                  <a href="https://www.google.com/maps/dir/?api=1&origin=Masjid+Railway+Station+Mumbai&destination=18.9566658,72.8281651" target="_blank" rel="noopener" class="badge bg-primary-subtle text-primary text-decoration-none border px-2 py-1"><i class="fa-solid fa-train me-1"></i>From Station</a>
+                  <a href="https://www.google.com/maps/dir/?api=1&origin=Chhatrapati+Shivaji+Maharaj+International+Airport+Mumbai&destination=18.9566658,72.8281651" target="_blank" rel="noopener" class="badge bg-primary-subtle text-primary text-decoration-none border px-2 py-1"><i class="fa-solid fa-plane me-1"></i>From Airport</a>
+                </div>
+              </div>
+            </div>
+            <div class="mb-3 d-flex align-items-start gap-3">
+              <span class="p-2 bg-primary-subtle rounded"><i class="fa-solid fa-clock text-primary"></i></span>
+              <div>
+                <strong>Check-In / Check-Out Times:</strong>
+                <p class="text-muted small mb-0">Check-in: 24-Hour Front Desk (Share arrival time) | Check-out: 10:00 AM – 11:00 AM</p>
+              </div>
+            </div>
+            <div class="mb-3 d-flex align-items-start gap-3">
+              <span class="p-2 bg-primary-subtle rounded"><i class="fa-solid fa-phone text-primary"></i></span>
+              <div>
+                <strong>Call Front Desk:</strong>
+                <p class="text-muted small mb-0">
+                  <a href="tel:+919136121289" class="text-decoration-none text-dark fw-bold">+91 91361 21289</a>
+                </p>
+              </div>
+            </div>
+            <div class="mb-3 d-flex align-items-start gap-3">
+              <span class="p-2 bg-primary-subtle rounded"><i class="fa-brands fa-whatsapp text-primary fs-5"></i></span>
+              <div>
+                <strong>WhatsApp:</strong>
+                <p class="text-muted small mb-0 d-flex align-items-center gap-2 flex-wrap">
+                  <a href="https://wa.me/917303621289" target="_blank" rel="noopener" class="text-decoration-none text-primary fw-bold">+91 73036 21289</a>
+                  <button type="button" class="btn btn-secondary btn-sm py-0 px-2" style="font-size: 11px;" onclick="copyHotelText('+91 73036 21289', this)">
+                    <i class="fa-regular fa-copy me-1"></i>Copy
+                  </button>
+                </p>
+              </div>
+            </div>
+            <div class="d-flex align-items-start gap-3">
+              <span class="p-2 bg-primary-subtle rounded"><i class="fa-solid fa-bell-concierge text-primary"></i></span>
+              <div>
+                <strong>Reception:</strong>
+                <p class="text-muted small mb-0">24-Hour Front Desk (English &amp; Hindi) &amp; Room Service</p>
+              </div>
+            </div>
+            <div class="mt-3 d-flex align-items-start gap-3">
+              <span class="p-2 bg-danger-subtle rounded"><i class="fa-solid fa-ban text-danger"></i></span>
+              <div>
+                <strong>Couple Policy:</strong>
+                <p class="text-muted small mb-0"><strong class="text-danger">Unmarried couples are strictly not allowed.</strong> Valid Govt photo ID required for all guests.</p>
+              </div>
+            </div>
+            <div class="mt-4 pt-3 border-top">
+              <a href="https://www.booking.com/hotel/in/ajanta-mumbai2.en-gb.html" target="_blank" rel="noopener" class="btn btn-outline-primary btn-sm w-100 fw-semibold">
+                <i class="fa-solid fa-arrow-up-right-from-square me-1"></i> View Our Verified Booking.com Listing
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-6">
+          <div class="card h-100 p-4 border shadow-sm d-flex flex-column justify-content-between">
+            <div>
+              <h5 class="fw-bold mb-2"><i class="fa-solid fa-comments text-primary me-2"></i>Connect With Us Directly</h5>
+              <p class="text-muted small mb-4">
+                Have questions or need an instant room booking in South Mumbai? Reach out to Hotel Ajanta directly through Call or WhatsApp.
+              </p>
+
+              <div class="d-flex flex-column gap-3 mb-3">
+                <!-- 1. Call Button (Primary Deep Emerald) -->
+                <a href="tel:+919136121289" class="btn btn-primary btn-lg d-flex align-items-center justify-content-center gap-2 fw-semibold">
+                  <i class="fa-solid fa-phone"></i>
+                  <span>Call: +91 91361 21289</span>
+                </a>
+
+                <!-- 2. WhatsApp Button (Secondary Warm Champagne Gold) -->
+                <a href="https://wa.me/917303621289?text=Hello%20Hotel%20Ajanta,%20I%20would%20like%20to%20inquire%20about%20room%20availability." target="_blank" rel="noopener" class="btn btn-secondary btn-lg d-flex align-items-center justify-content-center gap-2 fw-semibold">
+                  <i class="fa-brands fa-whatsapp fs-5 text-primary"></i>
+                  <span>Chat on WhatsApp (+91 73036 21289)</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="p-3 bg-light rounded border text-center small text-muted">
+              <i class="fa-solid fa-clock-rotate-left text-primary me-1"></i> Available 24/7 for booking queries, directions &amp; arrival coordination.
+            </div>
+          </div>
+        </div>
+
+        <!-- Google Maps Location Card -->
+        <div class="col-12">
+          <div class="card p-3 p-sm-4 border shadow-sm">
+            <div class="d-flex flex-column flex-sm-row justify-content-between align-items-sm-center gap-2 mb-3">
+              <div>
+                <h5 class="fw-bold mb-1"><i class="fa-solid fa-map-location-dot text-primary me-2"></i>Hotel Location Map</h5>
+                <p class="text-muted small mb-0">542, Gulalwadi Circle, Mumbai, Maharashtra 400004</p>
+              </div>
+              <a href="https://www.google.com/maps/search/?api=1&query=18.9566658,72.8281651" target="_blank" rel="noopener" class="btn btn-primary btn-sm fw-semibold d-inline-flex align-items-center justify-content-center gap-2">
+                <i class="fa-solid fa-diamond-turn-right"></i>
+                <span>Get Directions on Google Maps</span>
+              </a>
+            </div>
+            <div class="rounded overflow-hidden border map-embed-wrap">
+              <iframe
+                title="Hotel Ajanta Gulalwadi Circle Mumbai Google Map Location"
+                src="https://maps.google.com/maps?q=Hotel+Ajanta,+542,+Gulalwadi+Circle,+Mumbai+400004&t=&z=16&ie=UTF8&iwloc=&output=embed"
+                width="100%"
+                height="100%"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                style="border: 0; display: block;"
+                allowfullscreen>
+              </iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       Interactive FAQ Section (#D8C39E Warm Champagne Gold)
+       ========================================================================== -->
+  <section id="faq" class="py-5 section-champagne border-top">
+    <div class="container py-3" style="max-width: 850px;">
+      <div class="text-center mb-4">
+        <span class="badge bg-primary text-uppercase px-3 py-1 mb-2 fw-bold"><i class="fa-solid fa-circle-question me-1"></i> Guest Help</span>
+        <h2 class="fw-bold">Frequently Asked Questions</h2>
+        <p class="text-muted mb-0">Tap any question to view our check-in rules, pricing, and policies.</p>
+      </div>
+
+      <div class="accordion shadow-sm border rounded overflow-hidden" id="hotelFaqAccordion">
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faqOne" aria-expanded="true" aria-controls="faqOne">
+              <i class="fa-solid fa-ban text-danger me-2"></i> Are unmarried couples allowed at Hotel Ajanta?
+            </button>
+          </h2>
+          <div id="faqOne" class="accordion-collapse collapse show" data-bs-parent="#hotelFaqAccordion">
+            <div class="accordion-body small text-muted">
+              No. <strong class="text-danger">Unmarried couples are strictly not allowed.</strong> We welcome families, married couples (with valid marriage/family verification), and corporate or solo travelers. Original Government photo ID is mandatory for all guests (minimum check-in age: 18).
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqTwo" aria-expanded="false" aria-controls="faqTwo">
+              <i class="fa-solid fa-wallet text-primary me-2"></i> Do I have to pay online in advance?
+            </button>
+          </h2>
+          <div id="faqTwo" class="accordion-collapse collapse" data-bs-parent="#hotelFaqAccordion">
+            <div class="accordion-body small text-muted">
+              No online prepayment is required here. Submit your booking request to send your voucher directly to our hotel WhatsApp, and <strong>pay at the hotel reception</strong> via Cash or UPI when you check in.
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqThree" aria-expanded="false" aria-controls="faqThree">
+              <i class="fa-solid fa-clock text-primary me-2"></i> What are the check-in and check-out timings?
+            </button>
+          </h2>
+          <div id="faqThree" class="accordion-collapse collapse" data-bs-parent="#hotelFaqAccordion">
+            <div class="accordion-body small text-muted">
+              Hotel Ajanta offers <strong>24-hour check-in</strong> (please let us know your expected arrival time in advance) and <strong>Check-Out is from 10:00 AM to 11:00 AM</strong>.
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqFour" aria-expanded="false" aria-controls="faqFour">
+              <i class="fa-solid fa-square-parking text-primary me-2"></i> Is parking and Wi-Fi available?
+            </button>
+          </h2>
+          <div id="faqFour" class="accordion-collapse collapse" data-bs-parent="#hotelFaqAccordion">
+            <div class="accordion-body small text-muted">
+              <div class="mb-2"><strong><i class="fa-solid fa-wifi text-primary me-1"></i> Wi-Fi:</strong> Yes</div>
+              <div>
+                <strong><i class="fa-solid fa-square-parking text-primary me-1"></i> Parking:</strong> Private parking is available at a nearby location (₹200 per day, no reservation needed).<br>
+                <span class="d-inline-block mt-1"><i class="fa-solid fa-phone text-primary me-1"></i> <strong>Nearby Parking (Sachin Garage, Girgaon):</strong> <a href="tel:+919004108123" class="text-primary fw-bold text-decoration-none">+91 90041 08123</a> &nbsp;|&nbsp; <strong>Hotel Desk:</strong> <a href="tel:+919136121289" class="text-primary fw-bold text-decoration-none">+91 91361 21289</a></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       Footer (#0D2B24 Deep Royal Emerald)
+       ========================================================================== -->
+  <footer class="py-4 border-top small" style="background-color: #0D2B24;">
+    <div class="container">
+      <div class="row g-4 mb-3">
+        <div class="col-md-6">
+          <h6 class="fw-bold text-white mb-2"><i class="fa-solid fa-hotel me-2" style="color: #D8C39E;"></i>Hotel Ajanta</h6>
+          <p class="small mb-0" style="color: #EAE6DC; max-width: 440px;">
+            A 3-star family-friendly hotel in the heart of South Mumbai at 542, Gulalwadi Circle, Mumbai 400004. Air-conditioned rooms, 24/7 front desk, free Wi-Fi, room service, and nearby parking.
+          </p>
+        </div>
+        <div class="col-md-3">
+          <h6 class="fw-bold text-white mb-2">Quick Links</h6>
+          <ul class="list-unstyled mb-0">
+            <li><a href="#home" class="text-secondary text-decoration-none"><i class="fa-solid fa-angle-right me-1" style="color: #D8C39E;"></i> Home</a></li>
+            <li><a href="#about" class="text-secondary text-decoration-none"><i class="fa-solid fa-angle-right me-1" style="color: #D8C39E;"></i> About</a></li>
+            <li><a href="#rooms" class="text-secondary text-decoration-none"><i class="fa-solid fa-angle-right me-1" style="color: #D8C39E;"></i> Rooms</a></li>
+            <li><a href="#facilities" class="text-secondary text-decoration-none"><i class="fa-solid fa-angle-right me-1" style="color: #D8C39E;"></i> Facilities</a></li>
+          </ul>
+        </div>
+        <div class="col-md-3">
+          <h6 class="fw-bold text-white mb-2">Assistance &amp; Booking</h6>
+          <ul class="list-unstyled mb-0">
+            <li><a href="tel:+919136121289" class="text-secondary text-decoration-none"><i class="fa-solid fa-phone me-1" style="color: #D8C39E;"></i> Call: +91 91361 21289</a></li>
+            <li><a href="https://wa.me/917303621289" target="_blank" rel="noopener" class="text-secondary text-decoration-none"><i class="fa-brands fa-whatsapp me-1" style="color: #D8C39E;"></i> WhatsApp: +91 73036 21289</a></li>
+            <li><button type="button" class="btn btn-link text-secondary text-decoration-none p-0 border-0" data-bs-toggle="modal" data-bs-target="#manageBookingModal"><i class="fa-solid fa-ticket me-1" style="color: #D8C39E;"></i> Find Booking Status</button></li>
+            <li><a href="https://www.google.com/maps/search/?api=1&query=18.9566658,72.8281651" target="_blank" rel="noopener" class="text-secondary text-decoration-none"><i class="fa-solid fa-location-dot me-1" style="color: #D8C39E;"></i> Gulalwadi Circle, Mumbai (View Map)</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="border-top pt-3 text-secondary d-flex justify-content-between flex-wrap gap-2" style="border-color: rgba(216, 195, 158, 0.25) !important;">
+        <span>© 2026 Hotel Ajanta, Mumbai. All rights reserved.</span>
+        <span>Warm &amp; Reliable Central Mumbai Hospitality</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==========================================================================
+       Bootstrap Modal: Direct 1-Step Booking & Digital Voucher
+       ========================================================================== -->
+  <div class="modal fade" id="bookingModal" tabindex="-1" aria-labelledby="bookingModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+      <div class="modal-content border shadow">
+        <div class="modal-header">
+          <h5 class="modal-title fw-bold" id="bookingModalLabel"><i class="fa-brands fa-whatsapp text-primary me-2"></i>Book Room via WhatsApp</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-4">
+          <!-- Form Pane -->
+          <div id="bookingFormPane">
+            <form onsubmit="handleBookingSubmit(event)">
+              <div class="row g-2 mb-2">
+                <div class="col-6">
+                  <label class="form-label small fw-bold mb-1" for="modalCheckin"><i class="fa-regular fa-calendar me-1 text-primary"></i> Check-In *</label>
+                  <input type="date" id="modalCheckin" class="form-control form-control-sm" required onchange="calculateBookingPrice()">
+                </div>
+                <div class="col-6">
+                  <label class="form-label small fw-bold mb-1" for="modalCheckout"><i class="fa-regular fa-calendar-check me-1 text-primary"></i> Check-Out *</label>
+                  <input type="date" id="modalCheckout" class="form-control form-control-sm" required onchange="calculateBookingPrice()">
+                </div>
+              </div>
+
+              <!-- 1-Tap Quick Stay Duration Pills -->
+              <div class="d-flex align-items-center flex-wrap gap-1 mb-3">
+                <span class="small text-muted me-1"><i class="fa-regular fa-moon text-primary me-1"></i>Quick Stay:</span>
+                <button type="button" class="btn btn-secondary btn-sm py-0 px-2" style="font-size: 11px;" onclick="setModalNights(1)">1 Night</button>
+                <button type="button" class="btn btn-secondary btn-sm py-0 px-2" style="font-size: 11px;" onclick="setModalNights(2)">2 Nights</button>
+                <button type="button" class="btn btn-secondary btn-sm py-0 px-2" style="font-size: 11px;" onclick="setModalNights(3)">3 Nights</button>
+              </div>
+
+              <div class="mb-3">
+                <label class="form-label small fw-bold mb-1" for="modalRoom"><i class="fa-solid fa-bed me-1 text-primary"></i> Select Room *</label>
+                <select id="modalRoom" class="form-select form-select-sm" onchange="calculateBookingPrice()">
+                  <option value="1900" data-name="Deluxe Room" selected>Deluxe Room (₹1,900 / night)</option>
+                  <option value="2400" data-name="Standard Triple Room">Standard Triple Room (₹2,400 / night)</option>
+                  <option value="3300" data-name="Standard Quadruple Room">Standard Quadruple Room (₹3,300 / night)</option>
+                </select>
+              </div>
+
+              <div class="row g-2 mb-3">
+                <div class="col-6">
+                  <label class="form-label small fw-bold mb-1" for="modalGuests"><i class="fa-solid fa-users me-1 text-primary"></i> Guests</label>
+                  <select id="modalGuests" class="form-select form-select-sm">
+                    <option value="1">1 Person</option>
+                    <option value="2" selected>2 Persons</option>
+                    <option value="3">3 Persons</option>
+                    <option value="4">4 Persons</option>
+                  </select>
+                </div>
+                <div class="col-6">
+                  <label class="form-label small fw-bold mb-1" for="modalName"><i class="fa-solid fa-user me-1 text-primary"></i> Your Name *</label>
+                  <input type="text" id="modalName" class="form-control form-control-sm" placeholder="e.g. Rahul Sharma" required>
+                </div>
+              </div>
+
+              <div class="mb-3">
+                <label class="form-label small fw-bold mb-1" for="modalPhone"><i class="fa-brands fa-whatsapp me-1 text-primary"></i> Customer WhatsApp / Mobile No. *</label>
+                <div class="input-group input-group-sm">
+                  <span class="input-group-text bg-light text-muted fw-bold">+91</span>
+                  <input type="tel" id="modalPhone" class="form-control" placeholder="10-digit mobile number" pattern="[0-9]{10}" maxlength="10" required>
+                </div>
+                <div class="form-text text-muted" style="font-size: 11px;">Hotel desk verification aur booking voucher ke liye.</div>
+              </div>
+
+              <!-- Price Summary Card -->
+              <div class="card bg-light border p-3 mb-3">
+                <div class="d-flex justify-content-between small text-muted mb-2">
+                  <span id="modalRoomLabel">Deluxe Room (2 nights)</span>
+                  <span id="modalRoomCost" class="fw-semibold text-dark">₹3,800</span>
+                </div>
+                <div class="d-flex justify-content-between pt-2 border-top fw-bold fs-6">
+                  <span>Total Estimated Price:</span>
+                  <span id="modalTotalCost" class="text-primary fs-5">₹3,800</span>
+                </div>
+                <div class="small text-muted mt-1"><i class="fa-solid fa-circle-check text-primary me-1"></i> Pay at Hotel • Free cancellation anytime</div>
+              </div>
+
+              <!-- Hotel Policy Alert for Couples -->
+              <div class="alert alert-light border border-danger-subtle p-2 mb-3 d-flex align-items-center gap-2 text-start">
+                <span class="p-1 px-2 bg-danger-subtle text-danger rounded fw-bold small"><i class="fa-solid fa-ban me-1"></i>Policy</span>
+                <div class="text-danger small fw-semibold" style="font-size: 11.5px; line-height: 1.35;">
+                  Unmarried couples are strictly not allowed. Valid Government photo ID required at check-in.
+                </div>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-lg w-100 fw-bold d-flex align-items-center justify-content-center gap-2">
+                <i class="fa-brands fa-whatsapp fs-5"></i>
+                <span>Send Booking to Hotel WhatsApp</span>
+              </button>
+            </form>
+          </div>
+
+          <!-- Success Pane: Digital Voucher -->
+          <div id="bookingSuccessPane" style="display: none;" class="text-center">
+            <div class="text-primary fs-1 mb-2"><i class="fa-solid fa-circle-check"></i></div>
+            <h5 class="fw-bold mb-1">Booking Confirmed!</h5>
+            <p class="text-muted small mb-3">
+              Booking request <strong>Hotel WhatsApp (+91 73036 21289)</strong> ko bhej di gayi hai. Aap apna voucher yahan se <strong>Save</strong> kar sakte hain:
+            </p>
+
+            <!-- Prominent Save Voucher button for Customer -->
+            <div class="mb-3">
+              <button type="button" class="btn btn-primary btn-lg w-100 fw-bold d-flex align-items-center justify-content-center gap-2 shadow-sm" onclick="window.print()">
+                <i class="fa-solid fa-floppy-disk fs-5"></i>
+                <span>Save / Download Voucher</span>
+              </button>
+            </div>
+
+            <!-- Clean & Simple Voucher Slip -->
+            <div class="card bg-white border rounded-3 text-start p-3 p-sm-4 mb-3 shadow-sm voucher-card">
+              <!-- Header -->
+              <div class="d-flex justify-content-between align-items-center border-bottom pb-3 mb-3">
+                <div class="d-flex align-items-center gap-2">
+                  <div class="p-2 bg-primary text-white rounded"><i class="fa-solid fa-hotel"></i></div>
+                  <div>
+                    <h6 class="fw-bold text-dark mb-0">Hotel Ajanta</h6>
+                    <small class="text-muted">Gulalwadi Circle, Mumbai</small>
+                  </div>
+                </div>
+                <div class="text-end">
+                  <span class="badge bg-primary-subtle text-primary border fw-semibold px-2 py-1 mb-1">Confirmed</span>
+                  <div class="fw-bold text-primary font-monospace small" id="voucherRef"></div>
+                </div>
+              </div>
+
+              <!-- Details Grid -->
+              <div class="row g-3 mb-3">
+                <div class="col-6">
+                  <span class="text-muted text-uppercase fw-semibold" style="font-size: 11px; letter-spacing: 0.5px;">Guest Name</span>
+                  <div class="fw-bold text-dark fs-6 mt-1" id="voucherName"></div>
+                </div>
+                <div class="col-6">
+                  <span class="text-muted text-uppercase fw-semibold" style="font-size: 11px; letter-spacing: 0.5px;">Customer Phone</span>
+                  <div class="fw-bold text-dark fs-6 mt-1" id="voucherPhone"></div>
+                </div>
+                <div class="col-6">
+                  <span class="text-muted text-uppercase fw-semibold" style="font-size: 11px; letter-spacing: 0.5px;">Room Type</span>
+                  <div class="fw-bold text-dark fs-6 mt-1" id="voucherRoom"></div>
+                </div>
+                <div class="col-6">
+                  <span class="text-muted text-uppercase fw-semibold" style="font-size: 11px; letter-spacing: 0.5px;">Guests</span>
+                  <div class="fw-bold text-dark fs-6 mt-1" id="voucherGuests"></div>
+                </div>
+                <div class="col-6">
+                  <span class="text-muted text-uppercase fw-semibold" style="font-size: 11px; letter-spacing: 0.5px;">Check-In</span>
+                  <div class="fw-bold text-dark mt-1" id="voucherCheckin"></div>
+                  <small class="text-muted" style="font-size: 11px;">24-Hr Front Desk</small>
+                </div>
+                <div class="col-6">
+                  <span class="text-muted text-uppercase fw-semibold" style="font-size: 11px; letter-spacing: 0.5px;">Check-Out</span>
+                  <div class="fw-bold text-dark mt-1" id="voucherCheckout"></div>
+                  <small class="text-muted" style="font-size: 11px;">Until 11:00 AM</small>
+                </div>
+              </div>
+
+              <!-- Price Box -->
+              <div class="bg-light rounded-3 p-3 d-flex justify-content-between align-items-center border mb-3">
+                <div>
+                  <span class="text-muted small d-block">Estimated Total Amount</span>
+                  <small class="text-primary fw-semibold"><i class="fa-solid fa-circle-check me-1"></i>Pay at Hotel (Cash / UPI)</small>
+                </div>
+                <div class="fs-4 fw-bold text-primary" id="voucherTotal"></div>
+              </div>
+
+              <!-- Hotel Policy Note on Voucher -->
+              <div class="p-2 mb-3 bg-light border border-danger-subtle rounded text-danger small" style="font-size: 11px; line-height: 1.35;">
+                <i class="fa-solid fa-ban me-1"></i><strong>Policy Note:</strong> Unmarried couples are strictly not allowed. Valid Government photo ID is required for all guests at check-in.
+              </div>
+
+              <!-- Footer with Address and Contact -->
+              <div class="text-muted pt-2 border-top" style="font-size: 11.5px; line-height: 1.5;">
+                <div class="mb-1"><i class="fa-solid fa-location-dot text-primary me-1"></i> 542, Gulalwadi Circle, Mumbai, Maharashtra 400004</div>
+                <div><i class="fa-solid fa-phone text-primary me-1"></i> +91 91361 21289 &nbsp;|&nbsp; <i class="fa-brands fa-whatsapp text-primary me-1"></i> WhatsApp: +91 73036 21289</div>
+              </div>
+            </div>
+
+            <div class="d-flex justify-content-center gap-2">
+              <button type="button" class="btn btn-secondary btn-sm px-3" onclick="window.print()"><i class="fa-solid fa-print me-1"></i> Print Receipt</button>
+              <button type="button" class="btn btn-outline-primary btn-sm px-3" data-bs-dismiss="modal">Close</button>
+            </div>
+            <div class="mt-2 text-muted" style="font-size: 11px;">
+              Hotel WhatsApp open nahi hua? <a id="waDirectFallback" href="#" target="_blank" rel="noopener" class="text-primary fw-bold text-decoration-underline">Yahan click karke hotel ko bhejein</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       Bootstrap Modal: Find / Manage Booking
+       ========================================================================== -->
+  <div class="modal fade" id="manageBookingModal" tabindex="-1" aria-labelledby="manageBookingModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+      <div class="modal-content border shadow">
+        <div class="modal-header">
+          <h5 class="modal-title fw-bold" id="manageBookingModalLabel">Find Your Booking</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-4">
+          <p class="text-muted small mb-3">Enter your <strong>Booking Reference (e.g. SB-123456)</strong>, Phone Number, or Guest Name:</p>
+          <form onsubmit="handleSearchBooking(event)" class="d-flex gap-2 mb-3">
+            <input type="text" id="searchQuery" class="form-control form-control-sm" placeholder="Booking Ref, Phone, or Name" required>
+            <button type="submit" class="btn btn-primary btn-sm px-3">Search</button>
+          </form>
+          <div id="searchResults"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       Bootstrap Modal: Interactive Gallery Lightbox
+       ========================================================================== -->
+  <div class="modal fade" id="galleryLightboxModal" tabindex="-1" aria-labelledby="lightboxTitle" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content border shadow">
+        <div class="modal-header py-2 px-3">
+          <div class="d-flex align-items-center gap-2 overflow-hidden">
+            <span class="badge bg-primary" id="lightboxCounter">1 / 9</span>
+            <h6 class="modal-title fw-bold mb-0 text-truncate" id="lightboxTitle">Hotel Photo</h6>
+          </div>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-0">
+          <div class="lightbox-stage">
+            <img id="lightboxImage" src="" alt="Hotel Ajanta Gallery Photo">
+          </div>
+        </div>
+        <div class="modal-footer flex-wrap justify-content-between gap-2 py-2 px-2 px-sm-3 bg-white border-top">
+          <button type="button" class="btn btn-secondary btn-sm px-2 px-sm-3" onclick="navigateGallery(-1)">
+            <i class="fa-solid fa-chevron-left me-1"></i> Prev
+          </button>
+          <div class="d-flex gap-2">
+            <button type="button" id="lightboxBookBtn" class="btn btn-primary btn-sm px-2 px-sm-3 fw-semibold" onclick="bookFromLightbox()">
+              <i class="fa-brands fa-whatsapp me-1"></i> Book This Room
+            </button>
+            <button type="button" class="btn btn-secondary btn-sm px-2 px-sm-3" onclick="navigateGallery(1)">
+              Next <i class="fa-solid fa-chevron-right ms-1"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       Mobile Sticky Quick Action Bar (Mobile Only - 1-Tap Call, WhatsApp, Book)
+       ========================================================================== -->
+  <div class="fixed-bottom bg-white border-top shadow-lg p-2 d-md-none" style="z-index: 1040;">
+    <div class="row g-2">
+      <div class="col-4">
+        <a href="tel:+919136121289" class="btn btn-secondary btn-sm w-100 d-flex flex-column align-items-center justify-content-center py-1">
+          <i class="fa-solid fa-phone fs-6 mb-1 text-primary"></i>
+          <span class="fw-bold" style="font-size: 11px;">Call</span>
+        </a>
+      </div>
+      <div class="col-4">
+        <a href="https://wa.me/917303621289?text=Hello%20Hotel%20Ajanta,%20I%20would%20like%20to%20inquire%20about%20room%20availability." target="_blank" rel="noopener" class="btn btn-secondary btn-sm w-100 d-flex flex-column align-items-center justify-content-center py-1">
+          <i class="fa-brands fa-whatsapp fs-6 mb-1 text-primary"></i>
+          <span class="fw-bold" style="font-size: 11px;">WhatsApp</span>
+        </a>
+      </div>
+      <div class="col-4">
+        <button type="button" class="btn btn-primary btn-sm w-100 d-flex flex-column align-items-center justify-content-center py-1" data-bs-toggle="modal" data-bs-target="#bookingModal" onclick="calculateBookingPrice()">
+          <i class="fa-solid fa-calendar-check fs-6 mb-1"></i>
+          <span class="fw-bold" style="font-size: 11px;">Book Now</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Back to Top Button -->
+  <button type="button" id="backToTopBtn" class="btn btn-primary shadow back-to-top-btn" onclick="window.scrollTo({ top: 0, behavior: 'smooth' })" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- Bootstrap 5.3.3 Bundle JS (Primary jsDelivr + Automatic Fallback cdnjs) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    if (typeof bootstrap === 'undefined') {
+      document.write('<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"><\/script>');
+    }
+  </script>
+
+  <!-- Self-Contained Application Script (Zero External JS 404 Risk) -->
+  <script>
+/**
+ * Hotel Ajanta, Mumbai - Interactive Booking & UI Script
+ * Powered by Bootstrap 5.3.3 with safe DOM fallbacks
+ */
+
+const HOTEL_CONFIG = {
+  name: 'Hotel Ajanta',
+  city: 'Mumbai',
+  phoneDisplay: '+91 91361 21289',
+  phoneDigits: '917303621289',
+  addressShort: '542, Gulalwadi Circle, Mumbai, Maharashtra 400004',
+  storageKey: 'hotel_ajanta_bookings'
+};
+
+const CURRENCIES = {
+  INR: { symbol: '₹', rate: 1.0 },
+  USD: { symbol: '$', rate: 0.012 },
+  EUR: { symbol: '€', rate: 0.011 },
+  AED: { symbol: 'AED ', rate: 0.044 }
+};
+
+let activeCurrency = 'INR';
+
+document.addEventListener('DOMContentLoaded', () => {
+  setupDefaultDates();
+  calculateBookingPrice();
+  updateQuickBarEstimate();
+  setupMobileNavAutoClose();
+  setupScrollInteractions();
+  setupRevealAnimations();
+});
+
+// Safe Bootstrap Modal helpers (work even if CDN fails/slow)
+function openModalById(id) {
+  const el = document.getElementById(id);
+  if (!el) return;
+  if (typeof bootstrap !== 'undefined' && bootstrap.Modal) {
+    bootstrap.Modal.getOrCreateInstance(el).show();
+  } else {
+    el.classList.add('show');
+    el.style.display = 'block';
+    el.removeAttribute('aria-hidden');
+    document.body.classList.add('modal-open');
+  }
+}
+
+function closeModalById(id) {
+  const el = document.getElementById(id);
+  if (!el) return;
+  if (typeof bootstrap !== 'undefined' && bootstrap.Modal) {
+    const inst = bootstrap.Modal.getInstance(el) || bootstrap.Modal.getOrCreateInstance(el);
+    inst.hide();
+  } else {
+    el.classList.remove('show');
+    el.style.display = 'none';
+    el.setAttribute('aria-hidden', 'true');
+    document.body.classList.remove('modal-open');
+  }
+}
+
+// Auto-close mobile navbar when a link is clicked
+function setupMobileNavAutoClose() {
+  const navCollapse = document.getElementById('navbarNav');
+  if (!navCollapse) return;
+  const navItems = navCollapse.querySelectorAll('.nav-link, .btn');
+  navItems.forEach(item => {
+    item.addEventListener('click', () => {
+      if (navCollapse.classList.contains('show')) {
+        if (typeof bootstrap !== 'undefined' && bootstrap.Collapse) {
+          const bsCollapse = bootstrap.Collapse.getInstance(navCollapse) || new bootstrap.Collapse(navCollapse);
+          bsCollapse.hide();
+        } else {
+          navCollapse.classList.remove('show');
+        }
+      }
+    });
+  });
+}
+
+// Setup default check-in and check-out dates
+function setupDefaultDates() {
+  const today = new Date();
+  const tomorrow = new Date(today);
+  tomorrow.setDate(tomorrow.getDate() + 1);
+
+  const checkout = new Date(tomorrow);
+  checkout.setDate(checkout.getDate() + 2);
+
+  const toDateInputString = (d) => d.toISOString().split('T')[0];
+
+  const inStr = toDateInputString(tomorrow);
+  const outStr = toDateInputString(checkout);
+
+  ['quickCheckin', 'modalCheckin'].forEach(id => {
+    const el = document.getElementById(id);
+    if (el) { el.value = inStr; el.min = toDateInputString(today); }
+  });
+
+  ['quickCheckout', 'modalCheckout'].forEach(id => {
+    const el = document.getElementById(id);
+    if (el) { el.value = outStr; el.min = inStr; }
+  });
+}
+
+function formatPrice(inrAmount) {
+  const { symbol, rate } = CURRENCIES[activeCurrency] || CURRENCIES.INR;
+  const val = Math.round(inrAmount * rate);
+  return `${symbol}${val.toLocaleString('en-IN')}`;
+}
+
+// Calculate Price for Booking
+function calculateBookingPrice() {
+  const inVal = document.getElementById('modalCheckin')?.value;
+  const outVal = document.getElementById('modalCheckout')?.value;
+  const roomSelect = document.getElementById('modalRoom');
+
+  if (!roomSelect) return;
+
+  const selectedOption = roomSelect.options[roomSelect.selectedIndex];
+  const roomPriceINR = parseFloat(selectedOption?.value || 1900);
+  const roomName = selectedOption?.getAttribute('data-name') || 'Deluxe Room';
+
+  // Sync & sanitize modal check-out when check-in changes
+  const modalOut = document.getElementById('modalCheckout');
+  if (inVal && outVal && modalOut) {
+    const dIn = new Date(inVal);
+    const minOut = new Date(dIn);
+    minOut.setDate(minOut.getDate() + 1);
+    const minOutStr = minOut.toISOString().split('T')[0];
+    modalOut.min = minOutStr;
+    if (new Date(outVal) <= dIn) {
+      modalOut.value = minOutStr;
+    }
+  }
+
+  const finalOutVal = modalOut?.value || outVal;
+  let nights = 1;
+  if (inVal && finalOutVal) {
+    const dIn = new Date(inVal);
+    const dOut = new Date(finalOutVal);
+    const diff = Math.ceil((dOut - dIn) / (1000 * 60 * 60 * 24));
+    if (diff > 0) nights = diff;
+  }
+
+  const grandTotal = roomPriceINR * nights;
+
+  // Update modal summary elements
+  const labelEl = document.getElementById('modalRoomLabel');
+  const roomCostEl = document.getElementById('modalRoomCost');
+  const totalCostEl = document.getElementById('modalTotalCost');
+
+  if (labelEl) labelEl.innerText = `${roomName} (${nights} night${nights > 1 ? 's' : ''})`;
+  if (roomCostEl) roomCostEl.innerText = formatPrice(grandTotal);
+  if (totalCostEl) totalCostEl.innerText = formatPrice(grandTotal);
+
+  return { nights, roomName, grandTotal };
+}
+
+// Open booking modal pre-selecting a room from the card
+function openBookingWithRoom(roomValue) {
+  const select = document.getElementById('modalRoom');
+  if (select) {
+    select.value = roomValue;
+  }
+  calculateBookingPrice();
+  openModalById('bookingModal');
+}
+
+// Sync from Quick Bar on Hero
+function syncQuickBarAndOpen() {
+  const qIn = document.getElementById('quickCheckin')?.value;
+  const qOut = document.getElementById('quickCheckout')?.value;
+  const qRoom = document.getElementById('quickRoom')?.value;
+  const qGuests = document.getElementById('quickGuests')?.value;
+
+  if (qIn) document.getElementById('modalCheckin').value = qIn;
+  if (qOut) document.getElementById('modalCheckout').value = qOut;
+  if (qRoom) document.getElementById('modalRoom').value = qRoom;
+  if (qGuests) document.getElementById('modalGuests').value = qGuests;
+
+  calculateBookingPrice();
+  openModalById('bookingModal');
+}
+
+// Format dates to human-friendly format (e.g. 25 Oct 2026)
+function formatHumanDate(dateStr) {
+  if (!dateStr) return '';
+  const parts = dateStr.split('-');
+  if (parts.length === 3) {
+    const d = new Date(parts[0], parts[1] - 1, parts[2]);
+    if (!isNaN(d.getTime())) {
+      return d.toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' });
+    }
+  }
+  return dateStr;
+}
+
+// Format clean, structured voucher message for Hotel WhatsApp
+function formatVoucherMessage(res) {
+  const inDate = formatHumanDate(res.checkIn);
+  const outDate = formatHumanDate(res.checkOut);
+
+  return (
+    `🏨 *${HOTEL_CONFIG.name}, ${HOTEL_CONFIG.city}* — New Room Booking Request\n` +
+    `-----------------------------------------\n` +
+    `📋 *Booking Ref:* #${res.ref}\n` +
+    `👤 *Guest Name:* ${res.guestName}\n` +
+    (res.guestPhone ? `📞 *Customer Phone:* ${res.guestPhone}\n` : '') +
+    `🛏️ *Room Type:* ${res.roomName}\n` +
+    `👥 *Guests:* ${res.guests || '2'} Person(s)\n` +
+    `📅 *Check-In:* ${inDate} (24-Hr Desk / From 12:00 PM)\n` +
+    `📅 *Check-Out:* ${outDate} (Until 11:00 AM)\n` +
+    `🌙 *Total Stay:* ${res.nights} Night${res.nights > 1 ? 's' : ''}\n` +
+    `💰 *Total Amount:* ${res.total}\n` +
+    `💳 *Payment:* Pay at Hotel (Cash / UPI)\n` +
+    `-----------------------------------------\n` +
+    `⚠️ *Hotel Policy:* Unmarried couples are strictly not allowed. Valid Govt Photo ID required at check-in.\n` +
+    `-----------------------------------------\n` +
+    `📍 *Hotel Address:*\n` +
+    `${HOTEL_CONFIG.addressShort}\n` +
+    `-----------------------------------------\n` +
+    `Hello ${HOTEL_CONFIG.name}, please confirm my room booking. Thank you!`
+  );
+}
+
+// Handle Booking Form Submission - Direct WhatsApp Booking & Voucher
+function handleBookingSubmit(event) {
+  event.preventDefault();
+
+  const name = document.getElementById('modalName')?.value.trim() || 'Guest';
+  const rawPhone = document.getElementById('modalPhone')?.value.trim() || '';
+  const inVal = document.getElementById('modalCheckin')?.value;
+  const outVal = document.getElementById('modalCheckout')?.value;
+  const guests = document.getElementById('modalGuests')?.value || '2';
+
+  // Sanitize phone number (remove non-digits)
+  let cleanPhone = rawPhone.replace(/\D/g, '');
+  if (cleanPhone.length === 12 && cleanPhone.startsWith('91')) {
+    cleanPhone = cleanPhone.slice(2);
+  } else if (cleanPhone.length === 11 && cleanPhone.startsWith('0')) {
+    cleanPhone = cleanPhone.slice(1);
+  }
+
+  const formattedPhone = cleanPhone.length === 10 ? `+91 ${cleanPhone}` : rawPhone;
+
+  if (!inVal || !outVal) {
+    alert('Please select Check-In and Check-Out dates.');
+    return;
+  }
+
+  if (new Date(outVal) <= new Date(inVal)) {
+    alert('Check-out date must be after check-in date.');
+    return;
+  }
+
+  const p = calculateBookingPrice();
+  const bookingRef = 'SB-' + Math.floor(100000 + Math.random() * 900000);
+
+  const reservation = {
+    ref: bookingRef,
+    guestName: name,
+    guestPhone: formattedPhone,
+    cleanPhone: cleanPhone,
+    guests: guests,
+    roomName: p.roomName,
+    checkIn: inVal,
+    checkOut: outVal,
+    nights: p.nights,
+    total: formatPrice(p.grandTotal),
+    bookingDate: new Date().toLocaleDateString()
+  };
+
+  // Build official voucher message for WhatsApp
+  const voucherMsg = formatVoucherMessage(reservation);
+  const waHotelUrl = `https://wa.me/${HOTEL_CONFIG.phoneDigits}?text=${encodeURIComponent(voucherMsg)}`;
+
+  // Save to localStorage
+  try {
+    const list = JSON.parse(localStorage.getItem(HOTEL_CONFIG.storageKey) || '[]');
+    list.unshift(reservation);
+    localStorage.setItem(HOTEL_CONFIG.storageKey, JSON.stringify(list));
+  } catch (err) {
+    console.error('Storage error:', err);
+  }
+
+  // Populate voucher view
+  if (document.getElementById('voucherRef')) document.getElementById('voucherRef').innerText = '#' + reservation.ref;
+  if (document.getElementById('voucherName')) document.getElementById('voucherName').innerText = reservation.guestName;
+  if (document.getElementById('voucherPhone')) document.getElementById('voucherPhone').innerText = formattedPhone || 'N/A';
+  if (document.getElementById('voucherRoom')) document.getElementById('voucherRoom').innerText = reservation.roomName;
+  if (document.getElementById('voucherGuests')) document.getElementById('voucherGuests').innerText = `${reservation.guests || '2'} Person(s)`;
+  if (document.getElementById('voucherCheckin')) document.getElementById('voucherCheckin').innerText = formatHumanDate(reservation.checkIn);
+  if (document.getElementById('voucherCheckout')) document.getElementById('voucherCheckout').innerText = formatHumanDate(reservation.checkOut);
+  if (document.getElementById('voucherTotal')) document.getElementById('voucherTotal').innerText = reservation.total;
+
+  const fallbackLink = document.getElementById('waDirectFallback');
+  if (fallbackLink) {
+    fallbackLink.href = waHotelUrl;
+  }
+
+  // Toggle views inside modal
+  document.getElementById('bookingFormPane').style.display = 'none';
+  document.getElementById('bookingSuccessPane').style.display = 'block';
+
+  // Automatically open WhatsApp with Hotel Ajanta containing the complete voucher
+  window.open(waHotelUrl, '_blank');
+}
+
+// Reset booking form when modal closes
+document.addEventListener('hidden.bs.modal', function(event) {
+  if (event.target.id === 'bookingModal') {
+    document.getElementById('bookingFormPane').style.display = 'block';
+    document.getElementById('bookingSuccessPane').style.display = 'none';
+  }
+});
+
+// Search Booking from localStorage
+function handleSearchBooking(event) {
+  event.preventDefault();
+  const query = document.getElementById('searchQuery')?.value.trim().toUpperCase();
+  const resultsDiv = document.getElementById('searchResults');
+  if (!query || !resultsDiv) return;
+
+  let list = [];
+  try {
+    list = JSON.parse(localStorage.getItem(HOTEL_CONFIG.storageKey) || '[]');
+  } catch (e) {
+    list = [];
+  }
+
+  const matches = list.filter(b =>
+    b.ref.toUpperCase().includes(query) ||
+    (b.guestPhone && b.guestPhone.toUpperCase().includes(query)) ||
+    (b.cleanPhone && b.cleanPhone.includes(query)) ||
+    (b.guestName && b.guestName.toUpperCase().includes(query))
+  );
+
+  if (matches.length === 0) {
+    resultsDiv.innerHTML = `
+      <div class="alert alert-secondary text-center my-3">
+        No booking found matching "${query}". Please check your Booking Ref, Phone, or Guest Name.
+      </div>
+    `;
+    return;
+  }
+
+  resultsDiv.innerHTML = matches.map(b => `
+    <div class="card mb-3 border shadow-sm">
+      <div class="card-body">
+        <div class="d-flex justify-content-between align-items-center mb-2">
+          <span class="fw-bold font-monospace text-primary fs-5">#${b.ref}</span>
+          <span class="badge bg-primary">Confirmed</span>
+        </div>
+        <h6 class="card-title fw-bold mb-1">${b.roomName}</h6>
+        <p class="text-muted small mb-2">Dates: ${b.checkIn} to ${b.checkOut} (${b.nights} nights)</p>
+        <div class="d-flex justify-content-between pt-2 border-top small mb-3">
+          <span>Guest: <strong>${b.guestName}</strong></span>
+          <span class="fw-bold text-primary">${b.total}</span>
+        </div>
+        <div class="d-grid gap-2">
+          ${b.cleanPhone && b.cleanPhone.length === 10 ? `
+            <a href="https://wa.me/91${b.cleanPhone}?text=${encodeURIComponent(formatVoucherMessage(b))}" target="_blank" rel="noopener" class="btn btn-secondary btn-sm fw-semibold d-flex align-items-center justify-content-center gap-1">
+              <i class="fa-brands fa-whatsapp fs-6 text-primary"></i>
+              <span>Send Voucher to Customer (+91 ${b.cleanPhone})</span>
+            </a>
+          ` : ''}
+          <a href="https://wa.me/${HOTEL_CONFIG.phoneDigits}?text=${encodeURIComponent(formatVoucherMessage(b))}" target="_blank" rel="noopener" class="btn btn-primary btn-sm fw-semibold d-flex align-items-center justify-content-center gap-1">
+            <i class="fa-solid fa-hotel fs-6"></i>
+            <span>Send to ${HOTEL_CONFIG.name} Desk</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  `).join('');
+}
+
+// ==========================================================================
+// Interactive Photo Gallery (Category Filter + Lightbox Tour)
+// ==========================================================================
+let currentGalleryIndex = 0;
+
+function getVisibleGalleryCards() {
+  const items = Array.from(document.querySelectorAll('#galleryGrid .gallery-item'));
+  return items
+    .filter(item => item.style.display !== 'none')
+    .map(item => item.querySelector('.gallery-card'))
+    .filter(Boolean);
+}
+
+function filterGallery(category, btnEl) {
+  document.querySelectorAll('#gallery .gallery-filter-btn').forEach(btn => btn.classList.remove('active'));
+  if (btnEl) btnEl.classList.add('active');
+
+  document.querySelectorAll('#galleryGrid .gallery-item').forEach(item => {
+    const matches = category === 'all' || item.getAttribute('data-category') === category;
+    item.style.display = matches ? '' : 'none';
+    if (matches) {
+      item.classList.remove('fade-in-soft');
+      void item.offsetWidth;
+      item.classList.add('fade-in-soft');
+    }
+  });
+}
+
+function renderLightboxCard(cards, index) {
+  if (!cards.length) return;
+  currentGalleryIndex = ((index % cards.length) + cards.length) % cards.length;
+  const card = cards[currentGalleryIndex];
+
+  const imgEl = document.getElementById('lightboxImage');
+  const titleEl = document.getElementById('lightboxTitle');
+  const counterEl = document.getElementById('lightboxCounter');
+  const bookBtn = document.getElementById('lightboxBookBtn');
+
+  const src = card.getAttribute('data-src') || '';
+  const title = card.getAttribute('data-title') || 'Hotel Photo';
+  const roomVal = card.getAttribute('data-room') || '';
+
+  if (imgEl) {
+    imgEl.classList.remove('lightbox-pop');
+    void imgEl.offsetWidth;
+    imgEl.src = src;
+    imgEl.alt = title;
+    imgEl.classList.add('lightbox-pop');
+  }
+  if (titleEl) titleEl.innerText = title;
+  if (counterEl) counterEl.innerText = `${currentGalleryIndex + 1} / ${cards.length}`;
+
+  if (bookBtn) {
+    bookBtn.setAttribute('data-room', roomVal || '1900');
+    bookBtn.innerHTML = roomVal
+      ? '<i class="fa-brands fa-whatsapp me-1"></i> Book This Room'
+      : '<i class="fa-brands fa-whatsapp me-1"></i> Book Now';
+  }
+}
+
+function openGalleryLightbox(cardEl) {
+  const cards = getVisibleGalleryCards();
+  const idx = cards.indexOf(cardEl);
+  if (idx === -1) return;
+
+  renderLightboxCard(cards, idx);
+  openModalById('galleryLightboxModal');
+}
+
+function navigateGallery(step) {
+  const cards = getVisibleGalleryCards();
+  if (!cards.length) return;
+  renderLightboxCard(cards, currentGalleryIndex + step);
+}
+
+function bookFromLightbox() {
+  const bookBtn = document.getElementById('lightboxBookBtn');
+  const roomVal = bookBtn?.getAttribute('data-room') || '1900';
+
+  closeModalById('galleryLightboxModal');
+  openBookingWithRoom(roomVal);
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+  // Keyboard support for gallery cards (Enter / Space) & lightbox (Left / Right)
+  document.querySelectorAll('#galleryGrid .gallery-card, .facility-card').forEach(card => {
+    card.addEventListener('keydown', e => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        card.click();
+      }
+    });
+  });
+
+  document.addEventListener('keydown', e => {
+    const lightboxEl = document.getElementById('galleryLightboxModal');
+    if (!lightboxEl || !lightboxEl.classList.contains('show')) return;
+    if (e.key === 'ArrowLeft') navigateGallery(-1);
+    if (e.key === 'ArrowRight') navigateGallery(1);
+  });
+
+  // Mobile touch swipe support inside Lightbox
+  const stage = document.querySelector('.lightbox-stage');
+  let touchStartX = 0;
+  if (stage) {
+    stage.addEventListener('touchstart', e => {
+      touchStartX = e.changedTouches[0]?.screenX || 0;
+    }, { passive: true });
+    stage.addEventListener('touchend', e => {
+      const diff = (e.changedTouches[0]?.screenX || 0) - touchStartX;
+      if (Math.abs(diff) > 45) {
+        navigateGallery(diff < 0 ? 1 : -1);
+      }
+    }, { passive: true });
+  }
+});
+
+// ==========================================================================
+// Website-Wide Interactive Controls (Quick Bar, About, Rooms, Facilities, Copy, Scroll)
+// ==========================================================================
+function updateQuickBarEstimate() {
+  const qInEl = document.getElementById('quickCheckin');
+  const qOutEl = document.getElementById('quickCheckout');
+  const qRoomEl = document.getElementById('quickRoom');
+  const badgeEl = document.getElementById('quickEstimateBadge');
+  if (!qInEl || !qOutEl || !qRoomEl || !badgeEl) return;
+
+  const dIn = new Date(qInEl.value);
+  if (!isNaN(dIn.getTime())) {
+    const minOut = new Date(dIn);
+    minOut.setDate(minOut.getDate() + 1);
+    const minStr = minOut.toISOString().split('T')[0];
+    qOutEl.min = minStr;
+    if (!qOutEl.value || new Date(qOutEl.value) <= dIn) {
+      qOutEl.value = minStr;
+    }
+  }
+
+  let nights = 1;
+  const dOut = new Date(qOutEl.value);
+  if (!isNaN(dIn.getTime()) && !isNaN(dOut.getTime())) {
+    const diff = Math.ceil((dOut - dIn) / (1000 * 60 * 60 * 24));
+    if (diff > 0) nights = diff;
+  }
+
+  const rate = parseFloat(qRoomEl.value || 1900);
+  const total = rate * nights;
+  badgeEl.innerText = `${nights} Night${nights > 1 ? 's' : ''} • ${formatPrice(total)}`;
+}
+
+function switchAboutTab(tabKey, btnEl) {
+  const map = {
+    overview: 'aboutTabOverview',
+    rules: 'aboutTabRules',
+    nearby: 'aboutTabNearby'
+  };
+  Object.values(map).forEach(id => {
+    const p = document.getElementById(id);
+    if (p) {
+      p.classList.add('d-none');
+      p.classList.remove('fade-in-soft');
+    }
+  });
+  const activePane = document.getElementById(map[tabKey]);
+  if (activePane) {
+    activePane.classList.remove('d-none');
+    activePane.classList.add('fade-in-soft');
+  }
+
+  if (btnEl && btnEl.parentElement) {
+    btnEl.parentElement.querySelectorAll('button').forEach(b => b.classList.remove('active'));
+    btnEl.classList.add('active');
+  }
+}
+
+function setModalNights(nights) {
+  const modalIn = document.getElementById('modalCheckin');
+  const modalOut = document.getElementById('modalCheckout');
+  if (!modalIn || !modalOut) return;
+
+  let dIn = modalIn.value ? new Date(modalIn.value) : new Date();
+  if (isNaN(dIn.getTime())) dIn = new Date();
+  if (!modalIn.value) {
+    modalIn.value = dIn.toISOString().split('T')[0];
+  }
+
+  const dOut = new Date(dIn);
+  dOut.setDate(dOut.getDate() + nights);
+  modalOut.value = dOut.toISOString().split('T')[0];
+  calculateBookingPrice();
+}
+
+let selectedStayNights = 1;
+
+function filterRooms(type, btnEl) {
+  if (btnEl && btnEl.parentElement) {
+    btnEl.parentElement.querySelectorAll('button').forEach(b => b.classList.remove('active'));
+    btnEl.classList.add('active');
+  }
+
+  document.querySelectorAll('#roomsGrid .room-item').forEach(item => {
+    const matches = type === 'all' || item.getAttribute('data-room-type') === type;
+    item.style.display = matches ? '' : 'none';
+    if (matches) {
+      item.classList.remove('fade-in-soft');
+      void item.offsetWidth;
+      item.classList.add('fade-in-soft');
+    }
+  });
+}
+
+function adjustStayNights(delta) {
+  selectedStayNights = Math.max(1, Math.min(30, selectedStayNights + delta));
+  const label = document.getElementById('roomStayNightsLabel');
+  if (label) {
+    label.innerText = `${selectedStayNights} Night${selectedStayNights > 1 ? 's' : ''}`;
+  }
+
+  document.querySelectorAll('.room-stay-total[data-unit-price]').forEach(el => {
+    const unit = parseFloat(el.getAttribute('data-unit-price') || 1900);
+    const total = unit * selectedStayNights;
+    el.innerText = `${selectedStayNights} Night${selectedStayNights > 1 ? 's' : ''} Stay: ${formatPrice(total)}`;
+  });
+}
+
+function openBookingWithStay(roomValue) {
+  const modalIn = document.getElementById('modalCheckin');
+  const modalOut = document.getElementById('modalCheckout');
+  if (modalIn && modalOut && modalIn.value) {
+    const dIn = new Date(modalIn.value);
+    if (!isNaN(dIn.getTime())) {
+      const dOut = new Date(dIn);
+      dOut.setDate(dOut.getDate() + selectedStayNights);
+      modalOut.value = dOut.toISOString().split('T')[0];
+    }
+  }
+  openBookingWithRoom(roomValue);
+}
+
+function openSingleImageLightbox(src, title, roomVal) {
+  const allBtn = document.querySelector('#gallery .gallery-filter-btn');
+  const matchingCard = Array.from(document.querySelectorAll('#galleryGrid .gallery-card'))
+    .find(c => c.getAttribute('data-src') === src);
+
+  if (matchingCard) {
+    filterGallery('all', allBtn);
+    openGalleryLightbox(matchingCard);
+    return;
+  }
+
+  const imgEl = document.getElementById('lightboxImage');
+  const titleEl = document.getElementById('lightboxTitle');
+  const counterEl = document.getElementById('lightboxCounter');
+  const bookBtn = document.getElementById('lightboxBookBtn');
+
+  if (imgEl) { imgEl.src = src; imgEl.alt = title; }
+  if (titleEl) titleEl.innerText = title;
+  if (counterEl) counterEl.innerText = 'Photo';
+  if (bookBtn) bookBtn.setAttribute('data-room', roomVal || '1900');
+
+  openModalById('galleryLightboxModal');
+}
+
+const FACILITY_DETAILS = {
+  roomservice: {
+    icon: 'fa-solid fa-bell-concierge',
+    title: 'In-Room Service & Wake-Up Support',
+    desc: 'Attentive room service, daily linen upkeep, ironing facilities, and wake-up call assistance so business and family guests enjoy a hassle-free stay in South Mumbai.'
+  },
+  desk: {
+    icon: 'fa-solid fa-clock',
+    title: '24/7 Front Desk (English & Hindi)',
+    desc: 'Our round-the-clock reception desk at Gulalwadi Circle welcomes late-night train and flight arrivals, with friendly staff fluent in English and Hindi.'
+  },
+  ac: {
+    icon: 'fa-solid fa-snowflake',
+    title: 'Air-Conditioned Rooms, Smart TV & Free Wi-Fi',
+    desc: 'Every room features cool air conditioning, ceiling fan, flat-screen TV, wardrobe, private shower bathroom with free toiletries, and complimentary Wi-Fi.'
+  },
+  parking: {
+    icon: 'fa-solid fa-square-parking',
+    title: 'Nearby Private Parking (₹200/day)',
+    desc: 'Private parking is available at a nearby location (₹200 per day, no reservation needed), giving convenient access in bustling Gulalwadi Circle.'
+  }
+};
+
+function selectFacility(key, cardEl) {
+  const info = FACILITY_DETAILS[key];
+  if (!info) return;
+
+  document.querySelectorAll('.facility-card').forEach(c => c.classList.remove('active'));
+  if (cardEl) cardEl.classList.add('active');
+
+  const iconEl = document.getElementById('facilityDetailIcon');
+  const titleEl = document.getElementById('facilityDetailTitle');
+  const descEl = document.getElementById('facilityDetailDesc');
+
+  if (iconEl) iconEl.className = info.icon;
+  if (titleEl) titleEl.innerText = info.title;
+  if (descEl) descEl.innerText = info.desc;
+
+  const panel = document.getElementById('facilityDetailPanel');
+  if (panel) {
+    panel.classList.remove('fade-in-soft');
+    void panel.offsetWidth;
+    panel.classList.add('fade-in-soft');
+  }
+}
+
+function copyHotelText(text, btnEl) {
+  const onCopied = () => {
+    if (!btnEl) return;
+    const origHtml = btnEl.innerHTML;
+    btnEl.innerHTML = '<i class="fa-solid fa-check me-1"></i> Copied!';
+    setTimeout(() => { btnEl.innerHTML = origHtml; }, 1800);
+  };
+
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(text).then(onCopied).catch(() => {});
+  } else {
+    const temp = document.createElement('textarea');
+    temp.value = text;
+    document.body.appendChild(temp);
+    temp.select();
+    try { document.execCommand('copy'); onCopied(); } catch (e) {}
+    document.body.removeChild(temp);
+  }
+}
+
+function setupScrollInteractions() {
+  const backBtn = document.getElementById('backToTopBtn');
+  const sections = Array.from(document.querySelectorAll('section[id]'));
+  const navLinks = Array.from(document.querySelectorAll('#navbarNav .nav-link[href^="#"]'));
+
+  const onScroll = () => {
+    const y = window.scrollY || window.pageYOffset;
+    if (backBtn) {
+      backBtn.style.display = y > 350 ? 'flex' : 'none';
+    }
+
+    let currentId = 'home';
+    sections.forEach(sec => {
+      if (y + 130 >= sec.offsetTop) {
+        currentId = sec.id;
+      }
+    });
+
+    navLinks.forEach(link => {
+      const target = link.getAttribute('href')?.slice(1);
+      link.classList.toggle('active', target === currentId);
+    });
+  };
+
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+}
+
+function setupRevealAnimations() {
+  const aboutCols = Array.from(document.querySelectorAll('#about .row.align-items-center > .col-lg-6'));
+  aboutCols.forEach((col, i) => {
+    col.classList.add('reveal-item', i % 2 === 0 ? 'reveal-left' : 'reveal-right');
+  });
+
+  const staggeredGroups = [
+    document.querySelectorAll('#roomsGrid .room-card'),
+    document.querySelectorAll('#facilities .facility-card'),
+    document.querySelectorAll('#galleryGrid .gallery-card'),
+    document.querySelectorAll('#contact .card')
+  ];
+
+  staggeredGroups.forEach(group => {
+    Array.from(group).forEach((el, idx) => {
+      el.classList.add('reveal-item');
+      el.style.transitionDelay = `${(idx % 3) * 95}ms`;
+    });
+  });
+
+  const singleTargets = Array.from(document.querySelectorAll('section:not(#home) .text-center, #facilityDetailPanel, #faq .accordion'));
+  singleTargets.forEach(el => el.classList.add('reveal-item'));
+
+  const allTargets = Array.from(document.querySelectorAll('.reveal-item'));
+  if (!allTargets.length) return;
+
+  if (typeof IntersectionObserver === 'undefined') {
+    allTargets.forEach(el => el.classList.add('reveal-visible'));
+    return;
+  }
+
+  const observer = new IntersectionObserver((entries, obs) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('reveal-visible');
+        setTimeout(() => { entry.target.style.transitionDelay = ''; }, 700);
+        obs.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.08, rootMargin: '0px 0px -20px 0px' });
+
+  allTargets.forEach(el => observer.observe(el));
+}
+  </script>
+</body>
+</html>
